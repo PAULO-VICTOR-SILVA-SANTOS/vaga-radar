@@ -5,37 +5,37 @@
    "RemoteOK": {
     "zeros_seguidos": 0,
     "erros_seguidos": 0,
-    "ultimo_ok": "2026-11-30T23:56:55.084153+00:00"
+    "ultimo_ok": "2026-12-01T17:06:28.186812+00:00"
    },
    "Remotive": {
     "zeros_seguidos": 0,
     "erros_seguidos": 0,
-    "ultimo_ok": "2026-11-30T23:56:55.084153+00:00"
+    "ultimo_ok": "2026-12-01T17:06:28.186812+00:00"
    },
    "WeWorkRemotely": {
     "zeros_seguidos": 0,
     "erros_seguidos": 0,
-    "ultimo_ok": "2026-11-30T23:56:55.084153+00:00"
+    "ultimo_ok": "2026-12-01T17:06:28.186812+00:00"
    },
    "Himalayas": {
     "zeros_seguidos": 0,
     "erros_seguidos": 0,
-    "ultimo_ok": "2026-11-30T23:56:55.084153+00:00"
+    "ultimo_ok": "2026-12-01T17:06:28.186812+00:00"
    },
    "GitHub (frontendbr/vagas)": {
     "zeros_seguidos": 0,
     "erros_seguidos": 0,
-    "ultimo_ok": "2026-11-30T23:56:55.084153+00:00"
+    "ultimo_ok": "2026-12-01T17:06:28.186812+00:00"
    },
    "GitHub (react-brasil/vagas)": {
     "zeros_seguidos": 0,
     "erros_seguidos": 0,
-    "ultimo_ok": "2026-11-30T23:56:55.084153+00:00"
+    "ultimo_ok": "2026-12-01T17:06:28.186812+00:00"
    },
    "GitHub (backend-br/vagas)": {
     "zeros_seguidos": 0,
     "erros_seguidos": 0,
-    "ultimo_ok": "2026-11-30T23:56:55.084153+00:00"
+    "ultimo_ok": "2026-12-01T17:06:28.186812+00:00"
    },
    "GitHub (vuejs-br/vagas)": {
     "zeros_seguidos": 11,
@@ -45,12 +45,12 @@
    "GitHub (androiddevbr/vagas)": {
     "zeros_seguidos": 0,
     "erros_seguidos": 0,
-    "ultimo_ok": "2026-11-30T23:56:55.084153+00:00"
+    "ultimo_ok": "2026-12-01T17:06:28.186812+00:00"
    },
    "GitHub (nodejsdevbr/vagas)": {
     "zeros_seguidos": 0,
     "erros_seguidos": 0,
-    "ultimo_ok": "2026-11-30T23:56:55.084153+00:00"
+    "ultimo_ok": "2026-12-01T17:06:28.186812+00:00"
    },
    "Programathor": {
     "zeros_seguidos": 0,
@@ -60,7 +60,7 @@
    "E-mail": {
     "zeros_seguidos": 0,
     "erros_seguidos": 0,
-    "ultimo_ok": "2026-11-30T23:56:55.084153+00:00"
+    "ultimo_ok": "2026-12-01T17:06:28.186812+00:00"
    }
   },
   "ia": {
@@ -69,75 +69,6 @@
   "alertas": {}
  },
  "execucoes": [
-  {
-   "inicio": "2026-09-27T15:32:29.936429+00:00",
-   "duracao_s": 137.2,
-   "fontes": {
-    "RemoteOK": {
-     "vagas": 99,
-     "erro": null
-    },
-    "Remotive": {
-     "vagas": 17,
-     "erro": null
-    },
-    "WeWorkRemotely": {
-     "vagas": 25,
-     "erro": null
-    },
-    "Himalayas": {
-     "vagas": 20,
-     "erro": null
-    },
-    "GitHub (frontendbr/vagas)": {
-     "vagas": 30,
-     "erro": null
-    },
-    "GitHub (react-brasil/vagas)": {
-     "vagas": 12,
-     "erro": null
-    },
-    "GitHub (backend-br/vagas)": {
-     "vagas": 30,
-     "erro": null
-    },
-    "GitHub (vuejs-br/vagas)": {
-     "vagas": 0,
-     "erro": null
-    },
-    "GitHub (androiddevbr/vagas)": {
-     "vagas": 6,
-     "erro": null
-    },
-    "GitHub (nodejsdevbr/vagas)": {
-     "vagas": 11,
-     "erro": null
-    },
-    "E-mail": {
-     "vagas": 32,
-     "erro": null
-    }
-   },
-   "camadas": {
-    "brutas": 282,
-    "camada0_data": 176,
-    "novas": 166,
-    "camada1_keyword": 15,
-    "camada2_ia_avaliadas": 15,
-    "camada2_ia_aprovadas": 0,
-    "enviadas": 0
-   },
-   "ia": {
-    "ativa": true,
-    "chamadas": 15,
-    "falhas": 0,
-    "erros_429": 0,
-    "ultimo_erro": null,
-    "avaliacoes": []
-   },
-   "avisos": [],
-   "erro_fatal": null
-  },
   {
    "inicio": "2026-09-27T19:58:19.133431+00:00",
    "duracao_s": 105.8,
@@ -14561,6 +14492,312 @@
       "nota": 0,
       "aprovada": false,
       "motivo": "A vaga exige senioridade sênior e stack central em Java, o que é incompatível com o perfil júnior e fora da stack principal do candidato.",
+      "ia_ok": true
+     }
+    ]
+   },
+   "avisos": [],
+   "erro_fatal": null
+  },
+  {
+   "inicio": "2026-12-01T17:04:21.637880+00:00",
+   "duracao_s": 126.5,
+   "fontes": {
+    "RemoteOK": {
+     "vagas": 100,
+     "erro": null
+    },
+    "Remotive": {
+     "vagas": 16,
+     "erro": null
+    },
+    "WeWorkRemotely": {
+     "vagas": 25,
+     "erro": null
+    },
+    "Himalayas": {
+     "vagas": 20,
+     "erro": null
+    },
+    "GitHub (frontendbr/vagas)": {
+     "vagas": 9,
+     "erro": null
+    },
+    "GitHub (react-brasil/vagas)": {
+     "vagas": 7,
+     "erro": null
+    },
+    "GitHub (backend-br/vagas)": {
+     "vagas": 30,
+     "erro": null
+    },
+    "GitHub (androiddevbr/vagas)": {
+     "vagas": 2,
+     "erro": null
+    },
+    "GitHub (nodejsdevbr/vagas)": {
+     "vagas": 1,
+     "erro": null
+    },
+    "E-mail": {
+     "vagas": 36,
+     "erro": null
+    }
+   },
+   "camadas": {
+    "brutas": 246,
+    "camada0_data": 166,
+    "novas": 165,
+    "camada1_keyword": 24,
+    "camada2_ia_avaliadas": 24,
+    "camada2_ia_aprovadas": 0,
+    "enviadas": 0
+   },
+   "ia": {
+    "ativa": true,
+    "chamadas": 24,
+    "falhas": 0,
+    "erros_429": 0,
+    "ultimo_erro": null,
+    "avaliacoes": [
+     {
+      "titulo": "desenvolvedor pleno em Remoto. Pessoa Desenvolvedora Typescript - Pleno em VENHA SER #SANG",
+      "empresa": "Indeed",
+      "fonte": "E-mail (Indeed)",
+      "url": "https://br.indeed.com/?co=BR&utm_campaign=job_alerts&utm_medium=email&utm_source=jobseeker_emails&from=ja&tk=1k8p6r654gr93803",
+      "nota": 2,
+      "aprovada": false,
+      "motivo": "A vaga é para nível pleno, o que é incompatível com o perfil júnior do candidato.",
+      "ia_ok": true
+     },
+     {
+      "titulo": "Achar vagas",
+      "empresa": "Indeed",
+      "fonte": "E-mail (Indeed)",
+      "url": "https://cts.indeed.com/v3/H4sIAAAAAAAA_z2MQQ7CIBBF7zJrU8BEW7iBey9Qh7E0SMFxWJimdxc2bt_7_-1QwUEQKR-n1IOHdfNEfsCcFJwggdthRsx1k5tvS3PR51Fba7VpGl8rxnvgXJfQpHClP_0W6uWcqMxLxxL7P07lyqMJjM_31CLH8QOdUvXPgwAAAA/o6yV_rw_3WW1IJ1SXbNk22pWr3INdgG3YVLpENXmwpE",
+      "nota": 0,
+      "aprovada": false,
+      "motivo": "A descricao da vaga esta corrompida com caracteres de lixo e nao especifica cargo, requisitos ou tecnologias.",
+      "ia_ok": true
+     },
+     {
+      "titulo": "desenvolvedor pleno em Remoto. Pessoa Desenvolvedora Typescript - Pleno em VENHA SER #SANG",
+      "empresa": "Indeed",
+      "fonte": "E-mail (Indeed)",
+      "url": "https://cts.indeed.com/v3/H4sIAAAAAAAA_02NzQrCMBCE3yXQnrRpK9ofCKIHwav4AnWbNulPEtPkIKXv7lZEhD3MfsPMzMSTkgjnzFRSOnHwlkdS1ZzXEeiRVgDaK0cH3Up1BK2cVJ6zTyDYnYL0gvewfxH8w8bqkXVVCJqdb6EYmHFkQ0ZSzuRbeK1xNtnHaRYXRREnaMMgob8Lq30r0HTW8x99GY5okq3aSoV0HUDQVahdv1b1uTnYLBEWmmeOfcvyBhS4ggTbAAAA/-Z9iSoGWRBDPAkPAvVqW9cxTuiLgR0Ex_KEXSsGf10I",
+      "nota": 2,
+      "aprovada": false,
+      "motivo": "A vaga exige senioridade plena (desenvolvedor pleno), o que e incompativel com o perfil junior do candidato.",
+      "ia_ok": true
+     },
+     {
+      "titulo": "Pessoa Desenvolvedora Typescript - Pleno",
+      "empresa": "Indeed",
+      "fonte": "E-mail (Indeed)",
+      "url": "https://br.indeed.com/rc/clk/dl?jk=6cd7e71ef61df168&from=ja&qd=RnZhMybXSk4M3QtTVGXWoVP3QgH3Amd5lVe_pDDEVY5R8jLs8vK_QQOEyhR3ik38GMtql3xgCly8W0V-8v4s8dSh-L-8eHjsF0t8LNrT7NY&rd=cv__WBhDSvE4qmpjGmxYvJXef5NkBUPQ3HkIyXCDpdM&tk=1k8p6r654gr93803&alid=69de485faffb823f5e8e3e9b&bb=_KFmCUU7rxvqyjMqpxk1xIKma8om_JMCDrEwjvKVOr48G9zB9Tdt9sw5_uGdXPpjOKd4Lfj4Dz3ZU_jcho-0dOo14BE-fmtScGJd27KZQ3jmAAG3neKToETVLFLr1jU4Ly-cZNE6jvDGX_I3KqFTNlQlOie5Eans6kDdjM-zG54XeAiHYg-WQnCR8WAxYKF6&tmtk=1k8p6r654gr93803",
+      "nota": 2,
+      "aprovada": false,
+      "motivo": "A vaga exige nivel pleno, sendo inequivocamente incompativel com o perfil junior do candidato.",
+      "ia_ok": true
+     },
+     {
+      "titulo": "Analista Desenvolvedor ADVPL Sênior",
+      "empresa": "Indeed",
+      "fonte": "E-mail (Indeed)",
+      "url": "https://br.indeed.com/rc/clk/dl?jk=f381dea2ada0d180&from=ja&qd=RnZhMybXSk4M3QtTVGXWoVP3QgH3Amd5lVe_pDDEVY5R8jLs8vK_QQOEyhR3ik38GMtql3xgCly8W0V-8v4s8dSh-L-8eHjsF0t8LNrT7NY&rd=Ahaf72ZDihptgqsdvrpp6ZXef5NkBUPQ3HkIyXCDpdM&tk=1k8p6r654gr93803&alid=69de485faffb823f5e8e3e9b&bb=gHH8y0ujaNvyW5HZK6_uuNLnF91539lgsabYqcw3lsrBf-L5vD2rzJlUn6gWO8e-Fs6P45LcsF3R_ofX31S7NZil2SkISF3sYWvDOjUu0WqA-H1V10gf3gZ1IcPZT-OqsHnjxzZFxk13y2sMmVvJbZqSpMEV3iAOBDgVj39pRYd3YDRf58jhZ5GLJ69d9eiC&tmtk=1k8p6r654gr93803",
+      "nota": 0,
+      "aprovada": false,
+      "motivo": "A vaga exige senioridade sênior e conhecimento em ADVPL, sendo incompatível com o perfil júnior do candidato.",
+      "ia_ok": true
+     },
+     {
+      "titulo": "Desenvolvedor de SW Embarcado",
+      "empresa": "Indeed",
+      "fonte": "E-mail (Indeed)",
+      "url": "https://br.indeed.com/rc/clk/dl?jk=f9bda00c37ef51cf&from=ja&qd=RnZhMybXSk4M3QtTVGXWoVP3QgH3Amd5lVe_pDDEVY5R8jLs8vK_QQOEyhR3ik38GMtql3xgCly8W0V-8v4s8dSh-L-8eHjsF0t8LNrT7NY&rd=Ahaf72ZDihptgqsdvrpp6ZXef5NkBUPQ3HkIyXCDpdM&tk=1k8p6r654gr93803&alid=69de485faffb823f5e8e3e9b&bb=HjYO_UzmSHIOuV58n1Lg7pbuu1H6bDInK575rcPQ077Oxnl8ntfBT4510zGS63sXbtaYfD3Pytz1-5Uhg4welWNSqlgyDX64i55__4oNFovl_vGZyL6UM5LhLoJh4micNskgrR4JioZLRzkn3NSMTb51jqbeHTadWMXA7_fWg3ZFA99maEcq2ys25J763iQL&tmtk=1k8p6r654gr93803",
+      "nota": 0,
+      "aprovada": false,
+      "motivo": "A vaga de Desenvolvedor de SW Embarcado exige uma stack totalmente diferente do perfil de Full Stack web do candidato.",
+      "ia_ok": true
+     },
+     {
+      "titulo": "Desenvolvedor FICO Pleno",
+      "empresa": "Indeed",
+      "fonte": "E-mail (Indeed)",
+      "url": "https://br.indeed.com/rc/clk/dl?jk=b981cdb9d0e30f99&from=ja&qd=RnZhMybXSk4M3QtTVGXWoVP3QgH3Amd5lVe_pDDEVY5R8jLs8vK_QQOEyhR3ik38GMtql3xgCly8W0V-8v4s8dSh-L-8eHjsF0t8LNrT7NY&rd=Ahaf72ZDihptgqsdvrpp6ZXef5NkBUPQ3HkIyXCDpdM&tk=1k8p6r654gr93803&alid=69de485faffb823f5e8e3e9b&bb=vc1q52mEooDkUrn5tE2hiv_b0BuLvLcGzNkhFTS3B3pgxVK1hqGfYkmm6CGLpUjP3867uTNP8bI4kxCpibrSqcLID-Rpog9ZWJgp2QfUb4pXx-HrwFtXiGQ3znI30QhQupvcS4GDeFqWjm5seKvaPlGlxr48GbpxIKMSs1ESGEMA9aa9Sl5Dwzu50m24KwY3&tmtk=1k8p6r654gr93803",
+      "nota": 2,
+      "aprovada": false,
+      "motivo": "A vaga exige senioridade plena, o que e incompativel com o perfil junior do candidato.",
+      "ia_ok": true
+     },
+     {
+      "titulo": "Desenvolvedor Salesforce Pleno",
+      "empresa": "Indeed",
+      "fonte": "E-mail (Indeed)",
+      "url": "https://br.indeed.com/rc/clk/dl?jk=cb9a7a6c65a1ef34&from=ja&qd=RnZhMybXSk4M3QtTVGXWoVP3QgH3Amd5lVe_pDDEVY5R8jLs8vK_QQOEyhR3ik38GMtql3xgCly8W0V-8v4s8dSh-L-8eHjsF0t8LNrT7NY&rd=Ahaf72ZDihptgqsdvrpp6ZXef5NkBUPQ3HkIyXCDpdM&tk=1k8p6r654gr93803&alid=69de485faffb823f5e8e3e9b&bb=t3DXynVjfHbNGAdipzolFvEcZ38Mfakn6vrUUfiCqU-RZWebiipS4xVDoPyZ2OkKf9CmXVidkbXqoWHBl9NBZSK6wN7kfymRm3FZxXH-_pP-gsEOD_MDaxftuj63SaA8hy9SnVj3hsq88BsXlc2y_IhcffCOA6UBkP9wY9wQfrCoDN2B78G86sQ6F6n5RDba&tmtk=1k8p6r654gr93803",
+      "nota": 0,
+      "aprovada": false,
+      "motivo": "A vaga exige senioridade plena e tecnologia Salesforce incompatível com o perfil.",
+      "ia_ok": true
+     },
+     {
+      "titulo": "Desenvolvedor Salesforce Pleno",
+      "empresa": "Indeed",
+      "fonte": "E-mail (Indeed)",
+      "url": "https://br.indeed.com/rc/clk/dl?jk=15e41aaad20982e2&from=ja&qd=RnZhMybXSk4M3QtTVGXWoVP3QgH3Amd5lVe_pDDEVY5R8jLs8vK_QQOEyhR3ik38GMtql3xgCly8W0V-8v4s8dSh-L-8eHjsF0t8LNrT7NY&rd=cv__WBhDSvE4qmpjGmxYvJXef5NkBUPQ3HkIyXCDpdM&tk=1k8p6r654gr93803&alid=69de485faffb823f5e8e3e9b&bb=urI17VerQ8JfokRArlef-jbm4h5zzJaQJy8F6TQSBKJBXu2Wp6jNFGMs2B_bPufdcSikA2scwzNPURjZ4_Aek3DsqXXxScNFX-qHzM2dzRDd138c8W0ROoELv0-LOIBMmUDvtyZQYVdrkdOddM3XuJWV_tMR5nfwFn7xf0o1p8eLZRT48V3Jc-Lynr_mbfSH&tmtk=1k8p6r654gr93803",
+      "nota": 0,
+      "aprovada": false,
+      "motivo": "Incompativel por exigir senioridade pleno e tecnologia Salesforce fora do stack do candidato.",
+      "ia_ok": true
+     },
+     {
+      "titulo": "Desenvolvedor .Net Pleno",
+      "empresa": "Indeed",
+      "fonte": "E-mail (Indeed)",
+      "url": "https://br.indeed.com/rc/clk/dl?jk=425dba0c9d125ef1&from=ja&qd=RnZhMybXSk4M3QtTVGXWoVP3QgH3Amd5lVe_pDDEVY5R8jLs8vK_QQOEyhR3ik38GMtql3xgCly8W0V-8v4s8dSh-L-8eHjsF0t8LNrT7NY&rd=cv__WBhDSvE4qmpjGmxYvJXef5NkBUPQ3HkIyXCDpdM&tk=1k8p6r654gr93803&alid=69de485faffb823f5e8e3e9b&bb=65_OZM1aAz8q65K6PEbJz37ipV2P5PUe6Fyy6vIGbcpTOxB-HoWYyrDtlvLWOudpVRnBUne8wc9ZYB5u09U5j2zIaHWx0roYiLV3M32adicxEv-89sDt0SBeTGs--q-1Ycj0wSqHQA9NrM1_aM6SxRQAwBa0YCwNlaWbiT3YXcV-Z3xli4o5WlS0HykyUuea&tmtk=1k8p6r654gr93803",
+      "nota": 1,
+      "aprovada": false,
+      "motivo": "A vaga exige senioridade Pleno e tecnologia .NET, ambas incompativeis com o perfil.",
+      "ia_ok": true
+     },
+     {
+      "titulo": "Desenvolvimento Salesforce Pleno (Vaga afirmativa para mulheres e pessoas LGBTQIAPN+)",
+      "empresa": "Indeed",
+      "fonte": "E-mail (Indeed)",
+      "url": "https://br.indeed.com/rc/clk/dl?jk=4dd1cf7eb4b74831&from=ja&qd=RnZhMybXSk4M3QtTVGXWoVP3QgH3Amd5lVe_pDDEVY5R8jLs8vK_QQOEyhR3ik38GMtql3xgCly8W0V-8v4s8dSh-L-8eHjsF0t8LNrT7NY&rd=Ahaf72ZDihptgqsdvrpp6ZXef5NkBUPQ3HkIyXCDpdM&tk=1k8p6r654gr93803&alid=69de485faffb823f5e8e3e9b&bb=J9mAd7WkaQnfx0IYaLVP-S-t5e3WIoPLy-LEKQ7ykzEhdvvWzgfmGGvkYGNhXXANXc0rr2RQsRe6b0RMnG8ubFg8hphugVqUAYwpP0BL_zX6LpbuIa7VoWNX09rtYgGxyhkI477MXvNDRlpjP7FuA6ut_ljO1yp_lWw86hF0zvIV8ZkiNP1H9QY9DFPjdyTl&tmtk=1k8p6r654gr93803",
+      "nota": 2,
+      "aprovada": false,
+      "motivo": "A vaga exige senioridade Pleno, o que e incompativel com o perfil junior do candidato.",
+      "ia_ok": true
+     },
+     {
+      "titulo": "Desenvolvedor(a) Full Stack Java / Angular – Pleno",
+      "empresa": "Indeed",
+      "fonte": "E-mail (Indeed)",
+      "url": "https://br.indeed.com/rc/clk/dl?jk=052b0c60b39e71b6&from=ja&qd=RnZhMybXSk4M3QtTVGXWoVP3QgH3Amd5lVe_pDDEVY5R8jLs8vK_QQOEyhR3ik38GMtql3xgCly8W0V-8v4s8dSh-L-8eHjsF0t8LNrT7NY&rd=cv__WBhDSvE4qmpjGmxYvJXef5NkBUPQ3HkIyXCDpdM&tk=1k8p6r654gr93803&alid=69de485faffb823f5e8e3e9b&bb=htDewmduao1Ij7-ZX07YOnM0ShpVNyRFrjELiA8pRxxVq-5vVmeFupQGNdjTXE2-bmFMltK8r97UyNuwut4xdS83YRFiMblsbbZcWBN4mx8prmSmqR7Zrq4MOe7tr3KR1NWcyeiKnCw5H8bFHobpYLS58lv4l4DJT4WLTf1fgD3_rdbZxEvy2PNfFr9CCNfv&tmtk=1k8p6r654gr93803",
+      "nota": 0,
+      "aprovada": false,
+      "motivo": "A vaga exige senioridade Pleno e stack em Java/Angular, o que é incompatível com o perfil.",
+      "ia_ok": true
+     },
+     {
+      "titulo": "desenvolvedor pleno em Remoto. Desenvolvedor Full Stack Pleno em Arctron Software",
+      "empresa": "Indeed",
+      "fonte": "E-mail (Indeed)",
+      "url": "https://br.indeed.com/?co=BR&utm_campaign=job_alerts&utm_medium=email&utm_source=jobseeker_emails&from=ja&tk=1k8k29c0ngr93800",
+      "nota": 2,
+      "aprovada": false,
+      "motivo": "A vaga exige senioridade plena, o que e incompativel com o perfil junior do candidato.",
+      "ia_ok": true
+     },
+     {
+      "titulo": "Achar vagas",
+      "empresa": "Indeed",
+      "fonte": "E-mail (Indeed)",
+      "url": "https://cts.indeed.com/v3/H4sIAAAAAAAA_z2MTQ7CIBBG7zJrU2gTI8MN3HuBOpDSID_BGRPT9O7Cxu173_cOELAQmOvbKvVs056d926ikhRcIIE9YCUqkvnu-nK-6uWmEVHPXdNrp_gIrcgWuuQm_k-_1Y9ySb6u28Acxz-auKDDnMR8TI-c5w8nN3khgwAAAA/wrbNAT3-P5AE3b2_Gb0Ibh0oyndBnIc17Tj8KcTuKmc",
+      "nota": 2,
+      "aprovada": false,
+      "motivo": "O texto da vaga é uma listagem genérica de resultados de busca do Indeed (agregador) e não uma descrição de vaga específica válida para análise.",
+      "ia_ok": true
+     },
+     {
+      "titulo": "desenvolvedor pleno em Remoto. Desenvolvedor Full Stack Pleno em Arctron Software",
+      "empresa": "Indeed",
+      "fonte": "E-mail (Indeed)",
+      "url": "https://cts.indeed.com/v3/H4sIAAAAAAAA_02NzQrCMBCE3yXQntT-iNgUguhB8Cq-QN3EJk2TlDQRpPTd3YqIsIfZb5iZiURSExnCMNZZNgqIXmyU5ULwDTiTNQAu2pD1rlX2AM4GZaNgn0CyPSblGe_u_yL4pw_vDOuaFBw7XVPZsyGQFTGknsi38MJxttjl5T6nlOYF2tAr0DfpXWwlmsFH8aOvQSAaVWvXyiJdBhB0Deqglypd6ZJyak2snhX2zfMbrt0O6tsAAAA/f7QK4WJxA-9Lc_xJnCajs20Y93oBQO3Tf5X-LO5-6dE",
+      "nota": 2,
+      "aprovada": false,
+      "motivo": "A vaga exige senioridade plena, o que e incompativel com o perfil junior do candidato.",
+      "ia_ok": true
+     },
+     {
+      "titulo": "Desenvolvedor Full Stack Pleno",
+      "empresa": "Indeed",
+      "fonte": "E-mail (Indeed)",
+      "url": "https://br.indeed.com/rc/clk/dl?jk=a96a8095441adab4&from=ja&qd=RnZhMybXSk4M3QtTVGXWoVP3QgH3Amd5lVe_pDDEVY5R8jLs8vK_QQOEyhR3ik38c34FJHB7IkTSu2SR2OpvaFXCtbH2qLaUKjhGR1It6ig&rd=Ahaf72ZDihptgqsdvrpp6ZXef5NkBUPQ3HkIyXCDpdM&tk=1k8k29c0ngr93800&alid=69de485faffb823f5e8e3e9b&bb=AqGFcZPXACg0z7Y8ROxxJGYOYNsTD8BfYci5RNEM4-YVBNcBuXoXW1T0vP8JOZsDUxCLz0pak3RWndUp331kFqHSJANGaLOwzSJ-XwkNNbUE1RIdUoYkU7I7IjEWehdl1pLOdi2L1Zj4k-MRUEiQk1uaVMtmrmggPSEAnI7F-f_Gm3inIiiVUKx-m6j0EWHHSjtduSmgaBo%3D&tmtk=1k8k29c0ngr93800",
+      "nota": 2,
+      "aprovada": false,
+      "motivo": "A vaga exige senioridade Pleno, o que e incompativel com o perfil junior do candidato.",
+      "ia_ok": true
+     },
+     {
+      "titulo": "Analista Desenvolvedor ADVPL Sênior",
+      "empresa": "Indeed",
+      "fonte": "E-mail (Indeed)",
+      "url": "https://br.indeed.com/rc/clk/dl?jk=f381dea2ada0d180&from=ja&qd=RnZhMybXSk4M3QtTVGXWoVP3QgH3Amd5lVe_pDDEVY5R8jLs8vK_QQOEyhR3ik38c34FJHB7IkTSu2SR2OpvaFXCtbH2qLaUKjhGR1It6ig&rd=Ahaf72ZDihptgqsdvrpp6ZXef5NkBUPQ3HkIyXCDpdM&tk=1k8k29c0ngr93800&alid=69de485faffb823f5e8e3e9b&bb=1_YivbJNQs44V-Ruv-zoxpM1643AcDGsIONkWeedrdI98tU107TgE9n3csm7OdS4hKOKjI53Ai3vTpP2MgsaSkiKpoSuO9h66fvckfcYKSXkBUrox1-8ZJRrpiYeJrfFpkWEupXFCDhfYzxddOU76pXeEZjHIpsPdTaEp2n_82dWVUhgJsaJKZFImmtYwCwr&tmtk=1k8k29c0ngr93800",
+      "nota": 0,
+      "aprovada": false,
+      "motivo": "A vaga exige senioridade Sênior e tecnologia ADVPL, que não fazem parte do perfil do candidato.",
+      "ia_ok": true
+     },
+     {
+      "titulo": "Desenvolvedor de SW Embarcado",
+      "empresa": "Indeed",
+      "fonte": "E-mail (Indeed)",
+      "url": "https://br.indeed.com/rc/clk/dl?jk=f9bda00c37ef51cf&from=ja&qd=RnZhMybXSk4M3QtTVGXWoVP3QgH3Amd5lVe_pDDEVY5R8jLs8vK_QQOEyhR3ik38c34FJHB7IkTSu2SR2OpvaFXCtbH2qLaUKjhGR1It6ig&rd=Ahaf72ZDihptgqsdvrpp6ZXef5NkBUPQ3HkIyXCDpdM&tk=1k8k29c0ngr93800&alid=69de485faffb823f5e8e3e9b&bb=QZyQY7UgB4K3HGca_2CperImuW6tBJWUfQn-ejpypfgZYnnkTliD5XobMIVUjQWQ07M4lcRCvgrmCY9zUFo00ggXyEOLO_riVqlC6pQQg0uaXm94B8vV_RIld4i1d2Sce3BuYvhs1VXANChUCFcsBo29fdWXrbWZX8nRjCLLiR_w2y4kqqrOMWxk7Ka_BeVq&tmtk=1k8k29c0ngr93800",
+      "nota": 0,
+      "aprovada": false,
+      "motivo": "A vaga exige software embarcado, totalmente fora da stack e do perfil do candidato.",
+      "ia_ok": true
+     },
+     {
+      "titulo": "Desenvolvedor(a) Full Stack Java / Angular – Pleno",
+      "empresa": "Indeed",
+      "fonte": "E-mail (Indeed)",
+      "url": "https://br.indeed.com/rc/clk/dl?jk=052b0c60b39e71b6&from=ja&qd=RnZhMybXSk4M3QtTVGXWoVP3QgH3Amd5lVe_pDDEVY5R8jLs8vK_QQOEyhR3ik38c34FJHB7IkTSu2SR2OpvaFXCtbH2qLaUKjhGR1It6ig&rd=cv__WBhDSvE4qmpjGmxYvJXef5NkBUPQ3HkIyXCDpdM&tk=1k8k29c0ngr93800&alid=69de485faffb823f5e8e3e9b&bb=TO7x250dkdpGt3FVjGO0tDr_oLfzfrHNZUA6ECbej744KasbiwQnF_WX8fKZivbL0wKyaWRTjbujhrMvs_1snyGS2kwZ2s12bN4FQtFYCAx7n9FOOHpkq9a8BMHNFvIHqV2mUzJvN1HGxltNL5kQZ8RTUVlacBbHcljF1hmfL-ofHjdAafPd594Ss--hFLIh&tmtk=1k8k29c0ngr93800",
+      "nota": 1,
+      "aprovada": false,
+      "motivo": "A vaga exige senioridade plena e tecnologias incompatíveis como Java e Angular.",
+      "ia_ok": true
+     },
+     {
+      "titulo": "Desenvolvimento Salesforce Pleno (Vaga afirmativa para mulheres e pessoas LGBTQIAPN+)",
+      "empresa": "Indeed",
+      "fonte": "E-mail (Indeed)",
+      "url": "https://br.indeed.com/rc/clk/dl?jk=4dd1cf7eb4b74831&from=ja&qd=RnZhMybXSk4M3QtTVGXWoVP3QgH3Amd5lVe_pDDEVY5R8jLs8vK_QQOEyhR3ik38c34FJHB7IkTSu2SR2OpvaFXCtbH2qLaUKjhGR1It6ig&rd=Ahaf72ZDihptgqsdvrpp6ZXef5NkBUPQ3HkIyXCDpdM&tk=1k8k29c0ngr93800&alid=69de485faffb823f5e8e3e9b&bb=JQO4TnD-aG4eRVwDFZkp0cZAp2xxyxgra9b9vLYN2KEeKuwQ4pVzip-5HqAyVutaJ72YBfW9LBN7wn5l7W40itIhyBsOP_gpRWI9WpkudSt1RsGlnur9B4SKqMOA_b77ebOrS6bPN0fAIgTe73PMvnVOTXg_LV-SdwcepzmvdjcT9v1tCd_VVpHWUg1UfZlm&tmtk=1k8k29c0ngr93800",
+      "nota": 1,
+      "aprovada": false,
+      "motivo": "A vaga exige senioridade plena e tecnologia Salesforce incompatível com o perfil do candidato.",
+      "ia_ok": true
+     },
+     {
+      "titulo": "Desenvolvedor iOS Pleno (SwiftUI)",
+      "empresa": "Indeed",
+      "fonte": "E-mail (Indeed)",
+      "url": "https://br.indeed.com/rc/clk/dl?jk=80c8065e0f61f859&from=ja&qd=RnZhMybXSk4M3QtTVGXWoVP3QgH3Amd5lVe_pDDEVY5R8jLs8vK_QQOEyhR3ik38c34FJHB7IkTSu2SR2OpvaFXCtbH2qLaUKjhGR1It6ig&rd=Ahaf72ZDihptgqsdvrpp6ZXef5NkBUPQ3HkIyXCDpdM&tk=1k8k29c0ngr93800&alid=69de485faffb823f5e8e3e9b&bb=OyagouHCN1ivbwNN0BFCqxhpUYDBAetbFK62zk1BjtQRMILdoE8AvbTfDSziK97JUJiL1aEsstWbyuuAvgyfWA-fN9NJ1SKWqWOIxhLrDxhLV3cqZjCmwhqYNoAGqfSx6hpmQTj6fMuOHXXr31J4Az8AhVq3z_tP0tuxZKq2jzDFzIOJMXF7387hBzNq2vww&tmtk=1k8k29c0ngr93800",
+      "nota": 0,
+      "aprovada": false,
+      "motivo": "A vaga exige senioridade Pleno e tecnologia incompatible com o perfil (Desenvolvedor iOS/SwiftUI).",
+      "ia_ok": true
+     },
+     {
+      "titulo": "Desenvolvimento Java Pleno",
+      "empresa": "Indeed",
+      "fonte": "E-mail (Indeed)",
+      "url": "https://br.indeed.com/rc/clk/dl?jk=623cb448d06a98c7&from=ja&qd=RnZhMybXSk4M3QtTVGXWoVP3QgH3Amd5lVe_pDDEVY5R8jLs8vK_QQOEyhR3ik38c34FJHB7IkTSu2SR2OpvaFXCtbH2qLaUKjhGR1It6ig&rd=Ahaf72ZDihptgqsdvrpp6ZXef5NkBUPQ3HkIyXCDpdM&tk=1k8k29c0ngr93800&alid=69de485faffb823f5e8e3e9b&bb=MO2fRpczQcTCT3gPV328Dgh32qKH4W5o9cn9Wft2FIZqS8SYlE8lxH78WGYeXePSGEpVfBbhFNoxwdic7ixX_WS9VIjQTj_2A0hsQ8a2vB5shR6hFjYMjCWn1bcOJ0ZFrTGEYdm7ryz8Jo-IRSVjwDIO8TcLCrzdrRbm5Je3Q6Py63OD4ryG6YlgQuUAo1cK&tmtk=1k8k29c0ngr93800",
+      "nota": 0,
+      "aprovada": false,
+      "motivo": "A vaga exige senioridade Pleno e stack em Java, o que é incompatível com o perfil júnior e as tecnologias do candidato.",
+      "ia_ok": true
+     },
+     {
+      "titulo": "Pessoa Desenvolvedora Salesforce Pleno - Marketing Cloud (Afirmativa para mulheres + LGBTQ",
+      "empresa": "Indeed",
+      "fonte": "E-mail (Indeed)",
+      "url": "https://br.indeed.com/rc/clk/dl?jk=88a1bd6ef6c2ca09&from=ja&qd=RnZhMybXSk4M3QtTVGXWoVP3QgH3Amd5lVe_pDDEVY5R8jLs8vK_QQOEyhR3ik38c34FJHB7IkTSu2SR2OpvaFXCtbH2qLaUKjhGR1It6ig&rd=Ahaf72ZDihptgqsdvrpp6ZXef5NkBUPQ3HkIyXCDpdM&tk=1k8k29c0ngr93800&alid=69de485faffb823f5e8e3e9b&bb=JvO1bMKAEO5FQxB1dcipGJ6_vKfJ38AMTVP_R3nCmtU687kKxhR-cYE8bfRajd5icrLLOhC5h0ocANBvOkYlJ26-bWmbU8f7HELcs_6m5LJbzDoAGcrMDsvBZ3Jw0geKYcCP_N99D0n4JxoZlQkso4C_GOzq03fkc1mL5eqXgt4PQ0YAkyUklX0f-cRa_D_y&tmtk=1k8k29c0ngr93800",
+      "nota": 0,
+      "aprovada": false,
+      "motivo": "Vaga para nivel pleno e focada em Salesforce, tecnologia nao compativel com a stack do candidato.",
+      "ia_ok": true
+     },
+     {
+      "titulo": "Desenvolvimento Back-end Java Sênior com I.A.",
+      "empresa": "Indeed",
+      "fonte": "E-mail (Indeed)",
+      "url": "https://br.indeed.com/rc/clk/dl?jk=6e20265f23ac9da0&from=ja&qd=RnZhMybXSk4M3QtTVGXWoVP3QgH3Amd5lVe_pDDEVY5R8jLs8vK_QQOEyhR3ik38c34FJHB7IkTSu2SR2OpvaFXCtbH2qLaUKjhGR1It6ig&rd=Ahaf72ZDihptgqsdvrpp6ZXef5NkBUPQ3HkIyXCDpdM&tk=1k8k29c0ngr93800&alid=69de485faffb823f5e8e3e9b&bb=dWKg1cq7XI4ZbnA0jpvzJSWi9ELdYiD2Mx9GE6dlcFWLJCuboVNpbdZRqBnrItopTvWRam1vjLPNeyL7wqom22v7wBcNA01wvact51SeZijfRaJa-Fep9BCMUHCcKTmOIFMQ8cTb0kgV2KsBrxGSSlYIHtjg0SN34Cc4q0HxcSwCfXzh1X4kBh3htKMsIaPw&tmtk=1k8k29c0ngr93800",
+      "nota": 0,
+      "aprovada": false,
+      "motivo": "A vaga exige senioridade sênior e tecnologia Java incompatível com o perfil júnior do candidato.",
       "ia_ok": true
      }
     ]
