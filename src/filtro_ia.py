@@ -28,6 +28,15 @@ MODELO = "gemini-3.5-flash-lite"
 # execucao com varias vagas para avaliar.
 PAUSA_ENTRE_CHAMADAS_SEGUNDOS = 4.1
 
+# Erro passageiro da IA: tenta de novo antes de desistir.
+TENTATIVAS = 3
+ESPERA_RETENTATIVA_SEGUNDOS = 15
+
+# Fail-closed (decisao do Paulo, dez/2026): se a IA nao conseguir dar nota,
+# a vaga NAO e enviada. Como so vagas enviadas entram no historico, ela
+# volta a ser avaliada na proxima execucao.
+NOTA_SEM_AVALIACAO = 0
+
 INSTRUCAO = """Voce avalia vagas de emprego para um candidato especifico.
 
 PERFIL DO CANDIDATO:
@@ -60,10 +69,15 @@ especificada servem. "Pleno" no titulo ou como nivel da vaga e incompativel
 (nota 0-3), mesmo sem anos explicitos. Se a vaga pedir anos de experiencia,
 ate 2 anos ainda e boa aderencia; 3 anos ou mais derruba a nota.
 
-Localizacao: so Brasil (remoto BR, ou presencial/hibrido em qualquer cidade
-do Brasil). Vaga aberta ao "mundo todo" mas de empresa estrangeira, com
-fuso ou reunioes em horario estrangeiro, so serve se o texto deixar claro
-que contrata no Brasil.
+Localizacao: o candidato mora em Joao Pessoa/PB. Servem: (a) vaga 100%
+remota que contrata no Brasil; (b) presencial ou hibrida SOMENTE em Joao
+Pessoa/PB. Presencial ou hibrida em qualquer outra cidade (inclusive
+Recife, Campina Grande, Sao Paulo, Curitiba) = nota 0-3. Se o modelo de
+trabalho nao estiver claro, nota no maximo 7. Vaga aberta ao "mundo todo"
+mas de empresa estrangeira so serve se contratar no Brasil.
+
+Estagio: o candidato conclui a graduacao em 12/2026, entao estagio que exige
+matricula ativa em 2027 ou formatura de 2027 em diante = nota 0-3.
 
 Ingles: o candidato tem so nivel basico, entao exigencia de ingles
 intermediario pra cima (intermediario, avancado, fluente ou conversacional)
@@ -124,7 +138,7 @@ def _zerar_estatisticas():
 def _avaliar_detalhado(vaga):
     """Retorna (nota, motivo, status). status e 'ok' ou o tipo da falha."""
     if not config.GEMINI_API_KEY:
-        return 10, "IA sem chave configurada, vaga liberada", "sem_chave"
+        return NOTA_SEM_AVALIACAO, "IA sem chave configurada, vaga retida", "sem_chave"
 
     prompt = INSTRUCAO.format(
         perfil=config.PERFIL.strip(),
@@ -145,12 +159,20 @@ def _avaliar_detalhado(vaga):
     url = URL_API.format(modelo=MODELO)
 
     try:
-        resposta = requests.post(
-            url,
-            params={"key": config.GEMINI_API_KEY},
-            json=corpo,
-            timeout=45,
-        )
+        # Ate 3 tentativas para erros passageiros (sobrecarga 503, cota 429,
+        # erro 5xx do servidor), com espera crescente entre elas.
+        for tentativa in range(TENTATIVAS):
+            resposta = requests.post(
+                url,
+                params={"key": config.GEMINI_API_KEY},
+                json=corpo,
+                timeout=45,
+            )
+            if resposta.status_code in (429, 500, 502, 503, 504) and tentativa < TENTATIVAS - 1:
+                print(f"    [IA] HTTP {resposta.status_code}, tentando de novo ({tentativa + 2}/{TENTATIVAS})...")
+                time.sleep(ESPERA_RETENTATIVA_SEGUNDOS * (tentativa + 1))
+                continue
+            break
         resposta.raise_for_status()
         dados = resposta.json()
 
@@ -162,25 +184,26 @@ def _avaliar_detalhado(vaga):
 
         analise = _extrair_json(texto)
         if not analise:
-            return 10, "resposta da IA ilegivel, vaga liberada", "ilegivel"
+            return NOTA_SEM_AVALIACAO, "resposta da IA ilegivel, vaga retida para a proxima execucao", "ilegivel"
 
-        nota = int(analise.get("nota", 10))
+        nota = int(analise.get("nota", NOTA_SEM_AVALIACAO))
         motivo = str(analise.get("motivo", "")).strip() or "sem motivo informado"
         return max(0, min(10, nota)), motivo, "ok"
 
     except requests.HTTPError as erro:
-        # Fail-open: erro de rede ou de cota nao pode custar uma vaga boa.
+        # Fail-closed: sem nota real, a vaga nao vai pro Telegram; fica
+        # fora do historico e e reavaliada na proxima execucao.
         # Loga o corpo da resposta pra dar pra saber o motivo real (chave
         # invalida, cota gratuita esgotada, modelo indisponivel etc.).
         # Nao loga str(erro): o requests inclui a URL completa na mensagem,
         # e a URL desta API carrega a chave como query param.
         codigo = erro.response.status_code
         print(f"    [IA] HTTP {codigo} - corpo: {erro.response.text[:300]}")
-        return 10, f"IA indisponivel ({type(erro).__name__}), vaga liberada", f"http_{codigo}"
+        return NOTA_SEM_AVALIACAO, f"IA indisponivel (HTTP {codigo}), vaga retida para a proxima execucao", f"http_{codigo}"
     except Exception as erro:
         return (
-            10,
-            f"IA indisponivel ({type(erro).__name__}), vaga liberada",
+            NOTA_SEM_AVALIACAO,
+            f"IA indisponivel ({type(erro).__name__}), vaga retida para a proxima execucao",
             f"erro_{type(erro).__name__}",
         )
 

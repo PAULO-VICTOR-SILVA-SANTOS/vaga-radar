@@ -25,8 +25,8 @@
     "anos_experiencia_max": 2
   },
   "geografia": {
-    "regra": "SOMENTE Brasil: remoto BR ou presencial/hibrido em qualquer cidade do Brasil",
-    "descartar": "vaga internacional, ou que exija fuso horario ou idioma nao-BR como requisito central"
+    "regra": "Remoto 100% no Brasil, ou presencial/hibrido SOMENTE em Joao Pessoa/PB",
+    "descartar": "presencial/hibrido fora de Joao Pessoa; vaga internacional ou que exija fuso/idioma nao-BR"
   },
   "stack": {
     "linguagens": [
