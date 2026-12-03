@@ -49,8 +49,11 @@ Criterio da nota:
        de 2 anos de experiencia; vaga fora do Brasil ou que exige fuso ou
        idioma nao-BR; exige ingles intermediario pra cima; stack central
        que o candidato nao domina; ou e apenas banco de talentos)
-4-6  = parcialmente compativel (vale olhar, mas tem ressalva relevante)
-7-10 = boa aderencia (stack bate, senioridade bate, formato de trabalho bate)
+4-6  = parcialmente compativel (tem ressalva relevante)
+7    = quase: stack bate, mas exige algo importante que o candidato nao tem
+8-10 = encaixe real: stack central bate, senioridade bate, formato bate e
+       nao ha requisito obrigatorio fora do perfil. SO de 8 se o candidato
+       puder se candidatar hoje com chance concreta. Na duvida, de 7.
 
 Senioridade: so junior, trainee, estagio ou vaga sem senioridade
 especificada servem. "Pleno" no titulo ou como nivel da vaga e incompativel
@@ -66,13 +69,15 @@ Ingles: o candidato tem so nivel basico, entao exigencia de ingles
 intermediario pra cima (intermediario, avancado, fluente ou conversacional)
 derruba a nota.
 
-Gaps do candidato (Java/Spring Boot, SQL Server, Angular, .NET, PHP): se
-forem o requisito CENTRAL da vaga, a nota NAO passa de 5. Docker e testes
-automatizados (Jest, Pytest, Cypress) sao gaps mais leves: como requisito
-central, nota no maximo 6. Citados de passagem ou como diferencial desejavel,
+Gaps do candidato (Java/Spring Boot, SQL Server, Angular, .NET/C#, PHP, Ruby/Rails,
+Flutter/mobile nativo, Vue): se forem o requisito CENTRAL da vaga, a nota NAO
+passa de 5. AWS/Azure/GCP, Kubernetes, CI/CD completo, Celery/Redis/filas,
+microsservicos, LangChain/RAG/agentes ou Django como requisito OBRIGATORIO:
+nota no maximo 7. Docker e Pytest o
+candidato ja usou em projeto (nao sao gap). Citados de passagem ou como diferencial desejavel,
 ignore. Stack central React, Next.js, Node.js, Python/FastAPI, TypeScript,
-APIs REST, PostgreSQL ou MongoDB sustenta nota 7 ou mais, desde que
-senioridade e localizacao batam.
+APIs REST, PostgreSQL ou MongoDB sustenta nota 8 ou mais, desde que
+senioridade e localizacao batam e nao haja requisito obrigatorio fora do perfil.
 """
 
 

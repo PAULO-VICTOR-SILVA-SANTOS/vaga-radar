@@ -255,6 +255,7 @@ def buscar():
 
         vagas = []
         remetentes_conhecidos = [r.lower() for r in config.EMAIL_REMETENTES]
+        encaminhadores = [r.lower() for r in getattr(config, "EMAIL_ENCAMINHADORES", [])]
         lidas = 0
 
         for id_msg in ids:
@@ -265,13 +266,24 @@ def buscar():
             mensagem = email.message_from_bytes(dados[0][1])
             remetente = str(mensagem.get("From", "")).lower()
 
-            # So processa remetentes da lista.
-            if not any(r in remetente for r in remetentes_conhecidos):
+            encaminhado = any(r in remetente for r in encaminhadores)
+
+            # So processa remetentes da lista (ou encaminhamentos do Hotmail).
+            if not encaminhado and not any(r in remetente for r in remetentes_conhecidos):
                 continue
 
-            lidas += 1
             assunto = _decodificar_assunto(mensagem.get("Subject", ""))
             texto_puro, texto_html = _extrair_texto(mensagem)
+
+            # Encaminhado: so vale se o alerta original veio de uma plataforma
+            # conhecida (o remetente original aparece no corpo do e-mail).
+            if encaminhado:
+                cabecalho = (texto_puro or texto_html or "")[:3000].lower()
+                if not any(r in cabecalho for r in remetentes_conhecidos):
+                    continue
+                remetente = remetente + " " + cabecalho[:500]
+
+            lidas += 1
             corpo = _limpar_html(texto_html) or texto_puro
             links = _extrair_links(texto_html, texto_puro)
 
