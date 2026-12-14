@@ -5,37 +5,37 @@
    "RemoteOK": {
     "zeros_seguidos": 0,
     "erros_seguidos": 0,
-    "ultimo_ok": "2026-12-13T02:37:01.628749+00:00"
+    "ultimo_ok": "2026-12-14T02:22:02.667715+00:00"
    },
    "Remotive": {
     "zeros_seguidos": 0,
     "erros_seguidos": 0,
-    "ultimo_ok": "2026-12-13T02:37:01.628749+00:00"
+    "ultimo_ok": "2026-12-14T02:22:02.667715+00:00"
    },
    "WeWorkRemotely": {
     "zeros_seguidos": 0,
     "erros_seguidos": 0,
-    "ultimo_ok": "2026-12-13T02:37:01.628749+00:00"
+    "ultimo_ok": "2026-12-14T02:22:02.667715+00:00"
    },
    "Himalayas": {
     "zeros_seguidos": 0,
     "erros_seguidos": 0,
-    "ultimo_ok": "2026-12-13T02:37:01.628749+00:00"
+    "ultimo_ok": "2026-12-14T02:22:02.667715+00:00"
    },
    "GitHub (frontendbr/vagas)": {
     "zeros_seguidos": 0,
     "erros_seguidos": 0,
-    "ultimo_ok": "2026-12-13T02:37:01.628749+00:00"
+    "ultimo_ok": "2026-12-14T02:22:02.667715+00:00"
    },
    "GitHub (react-brasil/vagas)": {
     "zeros_seguidos": 0,
     "erros_seguidos": 0,
-    "ultimo_ok": "2026-12-13T02:37:01.628749+00:00"
+    "ultimo_ok": "2026-12-14T02:22:02.667715+00:00"
    },
    "GitHub (backend-br/vagas)": {
     "zeros_seguidos": 0,
     "erros_seguidos": 0,
-    "ultimo_ok": "2026-12-13T02:37:01.628749+00:00"
+    "ultimo_ok": "2026-12-14T02:22:02.667715+00:00"
    },
    "GitHub (vuejs-br/vagas)": {
     "zeros_seguidos": 11,
@@ -45,12 +45,12 @@
    "GitHub (androiddevbr/vagas)": {
     "zeros_seguidos": 0,
     "erros_seguidos": 0,
-    "ultimo_ok": "2026-12-13T02:37:01.628749+00:00"
+    "ultimo_ok": "2026-12-14T02:22:02.667715+00:00"
    },
    "GitHub (nodejsdevbr/vagas)": {
     "zeros_seguidos": 0,
     "erros_seguidos": 0,
-    "ultimo_ok": "2026-12-13T02:37:01.628749+00:00"
+    "ultimo_ok": "2026-12-14T02:22:02.667715+00:00"
    },
    "Programathor": {
     "zeros_seguidos": 0,
@@ -60,80 +60,15 @@
    "E-mail": {
     "zeros_seguidos": 0,
     "erros_seguidos": 0,
-    "ultimo_ok": "2026-12-13T02:37:01.628749+00:00"
+    "ultimo_ok": "2026-12-14T02:22:02.667715+00:00"
    }
   },
   "ia": {
-   "falhas_seguidas": 0
+   "falhas_seguidas": 1
   },
   "alertas": {}
  },
  "execucoes": [
-  {
-   "inicio": "2026-10-03T19:41:51.325593+00:00",
-   "duracao_s": 7.7,
-   "fontes": {
-    "RemoteOK": {
-     "vagas": 99,
-     "erro": null
-    },
-    "Remotive": {
-     "vagas": 16,
-     "erro": null
-    },
-    "WeWorkRemotely": {
-     "vagas": 25,
-     "erro": null
-    },
-    "Himalayas": {
-     "vagas": 20,
-     "erro": null
-    },
-    "GitHub (frontendbr/vagas)": {
-     "vagas": 24,
-     "erro": null
-    },
-    "GitHub (react-brasil/vagas)": {
-     "vagas": 12,
-     "erro": null
-    },
-    "GitHub (backend-br/vagas)": {
-     "vagas": 30,
-     "erro": null
-    },
-    "GitHub (androiddevbr/vagas)": {
-     "vagas": 6,
-     "erro": null
-    },
-    "GitHub (nodejsdevbr/vagas)": {
-     "vagas": 11,
-     "erro": null
-    },
-    "E-mail": {
-     "vagas": 12,
-     "erro": null
-    }
-   },
-   "camadas": {
-    "brutas": 255,
-    "camada0_data": 141,
-    "novas": 136,
-    "camada1_keyword": 0,
-    "camada2_ia_avaliadas": 0,
-    "camada2_ia_aprovadas": 0,
-    "enviadas": 0
-   },
-   "ia": {
-    "ativa": true,
-    "chamadas": 0,
-    "falhas": 0,
-    "erros_429": 0,
-    "ultimo_erro": null,
-    "avaliacoes": []
-   },
-   "avisos": [],
-   "erro_fatal": null
-  },
   {
    "inicio": "2026-10-03T23:33:08.284309+00:00",
    "duracao_s": 6.3,
@@ -11181,138 +11116,7 @@
     "falhas": 1,
     "erros_429": 0,
     "ultimo_erro": "http_503",
-    "avaliacoes": [
-     {
-      "titulo": "desenvolvedor pleno em Remoto. Desenvolvedor Full Stack Pleno em Arctron Software",
-      "empresa": "Indeed",
-      "fonte": "E-mail (Indeed)",
-      "url": "https://br.indeed.com/?co=BR&utm_campaign=job_alerts&utm_medium=email&utm_source=jobseeker_emails&from=ja&tk=1k8cglqv6gr93800",
-      "nota": 2,
-      "aprovada": false,
-      "motivo": "A vaga exige senioridade plena, o que e incompativel com o perfil junior do candidato.",
-      "ia_ok": true
-     },
-     {
-      "titulo": "Achar vagas",
-      "empresa": "Indeed",
-      "fonte": "E-mail (Indeed)",
-      "url": "https://cts.indeed.com/v3/H4sIAAAAAAAA_z2MQQ6DIBBF7zLrRrBJo3CD7nsBHCZgECE4LIzx7oWN2_f-fxdU0OCZ86GFWMqw7pbIDpiigBdE0BcYxFR3_tq2HD_yPUmllBybxm3F8PMlVeeb5FLpoWemXk6RsnEdc-j_MKPb2PlolmNukfv-A35h1qKDAAAA/94IRzsrM-Wh4xDei4S-bdDY3MdHVwYyL_nSjF6NuUlQ",
-      "nota": 2,
-      "aprovada": false,
-      "motivo": "O texto da vaga e apenas uma listagem generica de resultados de busca do Indeed, sem descricao clara de cargo, senioridade ou requisitos.",
-      "ia_ok": true
-     },
-     {
-      "titulo": "desenvolvedor pleno em Remoto. Desenvolvedor Full Stack Pleno em Arctron Software",
-      "empresa": "Indeed",
-      "fonte": "E-mail (Indeed)",
-      "url": "https://cts.indeed.com/v3/H4sIAAAAAAAA_02NzQrCMBCE3yXQnrR_ItpCED0IXsUXaLcxSZsmJd0cpPTd3YqIsIfZb5iZmQVWMYU4TlWaTgKCF4m2rRBtAm5IawAXLKbGSW1P4CxqGwT_BKLdOSqudI3_i9AfP70beFfH4PjlHivDR2QbNrBqZt_CW0uz-T4rDllZlllONhgN_UN5F6QiE30QP_oaBaFJS7vVlug6QKCrSWO_VvVHkAalGupmOlLfsrwB94uhadsAAAA/FaHxqWm-7BfHtl8k7M06BbB39vvI3InKLDXwgBA4Xc0",
-      "nota": 10,
-      "aprovada": true,
-      "motivo": "IA indisponivel (HTTPError), vaga liberada",
-      "ia_ok": false
-     },
-     {
-      "titulo": "Desenvolvedor Full Stack Pleno",
-      "empresa": "Indeed",
-      "fonte": "E-mail (Indeed)",
-      "url": "https://br.indeed.com/rc/clk/dl?jk=a96a8095441adab4&from=ja&qd=RnZhMybXSk4M3QtTVGXWoVP3QgH3Amd5lVe_pDDEVY5R8jLs8vK_QQOEyhR3ik38WFMYlV1MJA6tBKoB3tK66HjAdWyMMHUqfTzZYNnrU6M&rd=Ahaf72ZDihptgqsdvrpp6ZXef5NkBUPQ3HkIyXCDpdM&tk=1k8cglqv6gr93800&alid=69de485faffb823f5e8e3e9b&bb=NYLKNXwMj9EpeiFVQBWv01N5xQPz8GzbI3_YnPXyoXgF3X2-F088DArcq14yB5s_ERR1Vo9GYdNyqPjkM0cnZFiZOe2R3PD-LFDvpXfrhFe-i1F7ZTwSnjdz_WXLAg8UTbz-Yu66tZACwMmQdQNo5p2jSz35BcWCh6ZuLqLWkQANapmFujIdwsCCBytWbEZT&tmtk=1k8cglqv6gr93800",
-      "nota": 2,
-      "aprovada": false,
-      "motivo": "A vaga e para nivel pleno, sendo incompativel com o perfil junior do candidato.",
-      "ia_ok": true
-     },
-     {
-      "titulo": "Desenvolvedor(a) Pleno(a)",
-      "empresa": "Indeed",
-      "fonte": "E-mail (Indeed)",
-      "url": "https://br.indeed.com/rc/clk/dl?jk=32474f6fa0e2e651&from=ja&qd=RnZhMybXSk4M3QtTVGXWoVP3QgH3Amd5lVe_pDDEVY5R8jLs8vK_QQOEyhR3ik38WFMYlV1MJA6tBKoB3tK66HjAdWyMMHUqfTzZYNnrU6M&rd=cv__WBhDSvE4qmpjGmxYvJXef5NkBUPQ3HkIyXCDpdM&tk=1k8cglqv6gr93800&alid=69de485faffb823f5e8e3e9b&bb=Z4xL2s_7zlbox-RPSi1Ab5dYuYI8LPxgaYopRKrKBlhTrzrgcEhUJrIgR3AX7lWnuXlgvC1vh12M-AJEkSrGLP2PiGpKCRDOob21I9F8WgA6d1EdDuXPp1w_VMpbTdy7Yl4Dua6bLbQWRPKVYpBEfRtGrknyNGHy1caTAp6dtyT-jOA4brYwlw%3D%3D&tmtk=1k8cglqv6gr93800",
-      "nota": 2,
-      "aprovada": false,
-      "motivo": "A vaga e para nivel pleno, o que e incompativel com a senioridade junior do candidato.",
-      "ia_ok": true
-     },
-     {
-      "titulo": "ANALISTA DESENVOLVEDOR SENIOR",
-      "empresa": "Indeed",
-      "fonte": "E-mail (Indeed)",
-      "url": "https://br.indeed.com/rc/clk/dl?jk=4808b0c4d7364afc&from=ja&qd=RnZhMybXSk4M3QtTVGXWoVP3QgH3Amd5lVe_pDDEVY5R8jLs8vK_QQOEyhR3ik38WFMYlV1MJA6tBKoB3tK66BlkcePa9HzwseIQSAPsiIs&rd=cv__WBhDSvE4qmpjGmxYvJXef5NkBUPQ3HkIyXCDpdM&tk=1k8cglqv6gr93800&alid=69de485faffb823f5e8e3e9b&bb=2erz_ACT6xJO7KbTI28XVs-7Cy8cIjzyrLhOGujWU27vxfV-WcZDZkbxxQ8-nUYwhXqX-uBbZhGnCbPdf_iWXQFUwhl_peG4XAF69KBOyccTOuTKeRQIWneZISsl2l2FegcBp38Fb6VGP8DJdKKv7xLz7aq_6T4qTEYmqR-IEX9rtj6zXuiALTdCHlAEEO_B&tmtk=1k8cglqv6gr93800",
-      "nota": 0,
-      "aprovada": false,
-      "motivo": "A vaga é para Desenvolvedor Sênior, o que é incompatível com o perfil júnior do candidato.",
-      "ia_ok": true
-     },
-     {
-      "titulo": "Pessoa Desenvolvedora Typescript - Pleno",
-      "empresa": "Indeed",
-      "fonte": "E-mail (Indeed)",
-      "url": "https://br.indeed.com/rc/clk/dl?jk=6cd7e71ef61df168&from=ja&qd=RnZhMybXSk4M3QtTVGXWoVP3QgH3Amd5lVe_pDDEVY5R8jLs8vK_QQOEyhR3ik38WFMYlV1MJA6tBKoB3tK66BlkcePa9HzwseIQSAPsiIs&rd=cv__WBhDSvE4qmpjGmxYvJXef5NkBUPQ3HkIyXCDpdM&tk=1k8cglqv6gr93800&alid=69de485faffb823f5e8e3e9b&bb=JGIbqnuMTeWeSXv7QqhChp2gc_DrUp95W_Wr1223wyjzj59Pz8waRXkDXhoC1pwOzHlzUMoYX9ql0i-rIHBZlWf0MoAx63qsV5SCn5Z8QXOJrCPZ56ZcQh6SA4-u1GkSh27XLN2y7ptuofJhpHrTPPKVb569cJTJoV8UOBdPq15c7KexnK_eMufIRIWh1JSN&tmtk=1k8cglqv6gr93800",
-      "nota": 2,
-      "aprovada": false,
-      "motivo": "A vaga exige senioridade plena, o que e incompativel com o perfil junior do candidato.",
-      "ia_ok": true
-     },
-     {
-      "titulo": "Desenvolvedor de SW Embarcado",
-      "empresa": "Indeed",
-      "fonte": "E-mail (Indeed)",
-      "url": "https://br.indeed.com/rc/clk/dl?jk=f9bda00c37ef51cf&from=ja&qd=RnZhMybXSk4M3QtTVGXWoVP3QgH3Amd5lVe_pDDEVY5R8jLs8vK_QQOEyhR3ik38WFMYlV1MJA6tBKoB3tK66BlkcePa9HzwseIQSAPsiIs&rd=Ahaf72ZDihptgqsdvrpp6ZXef5NkBUPQ3HkIyXCDpdM&tk=1k8cglqv6gr93800&alid=69de485faffb823f5e8e3e9b&bb=ck0hDc4sC78COsRRH1VR4W9-xeF6Tk6bfuC4b8llFEype4HZthCNgrmI0WHePWodAbGKMzURcdo5AzPeex0O2po7KlfAnq-aSMDNAtamF-w-xArSzV2b1bUKtUiDj0HTv_kYsV-5s1JYaG09tsWfCwPaKE8WRraVFnyUn5wNBnUMQ6xo8k8WYFkdJUjJ9xse&tmtk=1k8cglqv6gr93800",
-      "nota": 0,
-      "aprovada": false,
-      "motivo": "A vaga de Desenvolvedor de SW Embarcado exige uma stack totalmente diferente do perfil de Full Stack web do candidato.",
-      "ia_ok": true
-     },
-     {
-      "titulo": "Desenvolvedor FICO Pleno",
-      "empresa": "Indeed",
-      "fonte": "E-mail (Indeed)",
-      "url": "https://br.indeed.com/rc/clk/dl?jk=b981cdb9d0e30f99&from=ja&qd=RnZhMybXSk4M3QtTVGXWoVP3QgH3Amd5lVe_pDDEVY5R8jLs8vK_QQOEyhR3ik38WFMYlV1MJA6tBKoB3tK66BlkcePa9HzwseIQSAPsiIs&rd=Ahaf72ZDihptgqsdvrpp6ZXef5NkBUPQ3HkIyXCDpdM&tk=1k8cglqv6gr93800&alid=69de485faffb823f5e8e3e9b&bb=Qkd09J60ZG6lTxuCGCRAtPS6UaHacZ6EIPUOGUwwAaaTK9Celc08MT1oBx46-MCeMod2xfdprRolyFd2tHFy95oPPqwJkbix8zCToSnOpSbvm_hsnDeqhEsP90iuSmpMV_3FMMZ-02HmQu8GK5JuC-UC0-Bpr0ytTQKLcg1JEytU2n4lno3sUW0o8yv1_ZBV&tmtk=1k8cglqv6gr93800",
-      "nota": 1,
-      "aprovada": false,
-      "motivo": "A vaga e para nivel pleno, o que e incompativel com o perfil junior do candidato.",
-      "ia_ok": true
-     },
-     {
-      "titulo": "Desenvolvedor .Net Pleno",
-      "empresa": "Indeed",
-      "fonte": "E-mail (Indeed)",
-      "url": "https://br.indeed.com/rc/clk/dl?jk=425dba0c9d125ef1&from=ja&qd=RnZhMybXSk4M3QtTVGXWoVP3QgH3Amd5lVe_pDDEVY5R8jLs8vK_QQOEyhR3ik38WFMYlV1MJA6tBKoB3tK66BlkcePa9HzwseIQSAPsiIs&rd=cv__WBhDSvE4qmpjGmxYvJXef5NkBUPQ3HkIyXCDpdM&tk=1k8cglqv6gr93800&alid=69de485faffb823f5e8e3e9b&bb=07lJxzRLw2-SJLWhF7PaYgVZRChK7-Jm5Md2fHKT8K1B7kaOCpxK6QPOx-fyc5UOi5C_iHq4kGEKxSQ65hKLS42x5P9G5gnM91X5VlpTW6LR4aAZAXfLsqHx0Tjzo_K-d85AV24J0nZfeWMryeEja0EBVKorPQjHuGKWPlONunzeVTV-y5mKva-vFRBrOpyX&tmtk=1k8cglqv6gr93800",
-      "nota": 0,
-      "aprovada": false,
-      "motivo": "A vaga exige senioridade plena e o ecossistema .NET, que sao incompativeis com o perfil do candidato.",
-      "ia_ok": true
-     },
-     {
-      "titulo": "Desenvolvedor(a) Java Backend SR [100% remoto]",
-      "empresa": "Indeed",
-      "fonte": "E-mail (Indeed)",
-      "url": "https://br.indeed.com/rc/clk/dl?jk=44b7cdd2df060d22&from=ja&qd=RnZhMybXSk4M3QtTVGXWoVP3QgH3Amd5lVe_pDDEVY5R8jLs8vK_QQOEyhR3ik38WFMYlV1MJA6tBKoB3tK66BlkcePa9HzwseIQSAPsiIs&rd=Ahaf72ZDihptgqsdvrpp6ZXef5NkBUPQ3HkIyXCDpdM&tk=1k8cglqv6gr93800&alid=69de485faffb823f5e8e3e9b&bb=wI1Bb8VMcI581Pnh93Db7wzPGP-vNFDn5umAdkSA9p0rcVGLhB_CycVaVR7lnDry1Sraa0l2g4XSqa4Fs2iZP9oIBKvfgmUyiE7W2bSgevZjTVVWgbTtqRr7W6qqin0EBrlknJctESZT9I7s_1iZlBcuK3QCp3EUQurKV7G4hMTrZMJoxGj6gnfYGsQKxml-&tmtk=1k8cglqv6gr93800",
-      "nota": 0,
-      "aprovada": false,
-      "motivo": "A vaga é para Desenvolvedor Backend Sênior (SR) e exige Java, o que é incompatível com a senioridade e o stack central do candidato.",
-      "ia_ok": true
-     },
-     {
-      "titulo": "Desenvolvedor Salesforce Pleno",
-      "empresa": "Indeed",
-      "fonte": "E-mail (Indeed)",
-      "url": "https://br.indeed.com/rc/clk/dl?jk=cb9a7a6c65a1ef34&from=ja&qd=RnZhMybXSk4M3QtTVGXWoVP3QgH3Amd5lVe_pDDEVY5R8jLs8vK_QQOEyhR3ik38WFMYlV1MJA6tBKoB3tK66BlkcePa9HzwseIQSAPsiIs&rd=Ahaf72ZDihptgqsdvrpp6ZXef5NkBUPQ3HkIyXCDpdM&tk=1k8cglqv6gr93800&alid=69de485faffb823f5e8e3e9b&bb=gXzsEEJOm1Bx1jc51Pllfc7-0mCQ5XnwezA1W-qy_Pf70XdK-4-J8nc7fBhcUCDYqFj7Bpb1hZbfIqlnbSR3WiaN1CTXsPZbwWGlMT9d8I-jMrVu9HmEJekUOiAD7dNUKm0owi7hkPWUbPYGi0ol3MaFlqiPvEcxslnGiPkaH5GZs3hwazu7iHlmpMLHS5Ro&tmtk=1k8cglqv6gr93800",
-      "nota": 1,
-      "aprovada": false,
-      "motivo": "A vaga exige senioridade Pleno e tecnologia Salesforce, que nao fazem parte do perfil do candidato.",
-      "ia_ok": true
-     },
-     {
-      "titulo": "Profissional Backend (Golang) Pleno - Remoto",
-      "empresa": "Indeed",
-      "fonte": "E-mail (Indeed)",
-      "url": "https://br.indeed.com/rc/clk/dl?jk=9ce4dd2823527d85&from=ja&qd=RnZhMybXSk4M3QtTVGXWoVP3QgH3Amd5lVe_pDDEVY5R8jLs8vK_QQOEyhR3ik38kMoX36mz3dXRigYC8iCXcChDzllO1e7FgczCETlGtOE&rd=Ahaf72ZDihptgqsdvrpp6ZXef5NkBUPQ3HkIyXCDpdM&tk=1k87hpai9gr93800&alid=69de485faffb823f5e8e3e9b&bb=vFT0Gh9lWHtAYjlEQ1Hw-crxQcm-BlI__abZuWwp9VDl8lL2CqDLoE0zwfcZAuvRQfsAehXjXpBfE-PHfO35W-W9RQl2a8Gv9ZgKWcSiJ9FSKRo38eek0Y6DJN83xTTcM7dcdm6LDuIfXoq5aw8zEIb9K_qr9N9-DM15--IPnKCwrY5K5_u1TfTnYPUbKMFt&tmtk=1k87hpai9gr93800",
-      "nota": 0,
-      "aprovada": false,
-      "motivo": "A vaga exige senioridade Pleno e linguagem Golang, sendo incompatível com o perfil.",
-      "ia_ok": true
-     }
-    ]
+    "avaliacoes": []
    },
    "avisos": [],
    "erro_fatal": null
@@ -23590,6 +23394,202 @@
       "aprovada": false,
       "motivo": "A vaga exige senioridade Sênior, o que é incompatível com o perfil júnior do candidato.",
       "ia_ok": true
+     }
+    ]
+   },
+   "avisos": [],
+   "erro_fatal": null
+  },
+  {
+   "inicio": "2026-12-14T02:20:59.701047+00:00",
+   "duracao_s": 63.0,
+   "fontes": {
+    "RemoteOK": {
+     "vagas": 100,
+     "erro": null
+    },
+    "Remotive": {
+     "vagas": 12,
+     "erro": null
+    },
+    "WeWorkRemotely": {
+     "vagas": 25,
+     "erro": null
+    },
+    "Himalayas": {
+     "vagas": 20,
+     "erro": null
+    },
+    "GitHub (frontendbr/vagas)": {
+     "vagas": 10,
+     "erro": null
+    },
+    "GitHub (react-brasil/vagas)": {
+     "vagas": 8,
+     "erro": null
+    },
+    "GitHub (backend-br/vagas)": {
+     "vagas": 30,
+     "erro": null
+    },
+    "GitHub (androiddevbr/vagas)": {
+     "vagas": 2,
+     "erro": null
+    },
+    "GitHub (nodejsdevbr/vagas)": {
+     "vagas": 1,
+     "erro": null
+    },
+    "E-mail": {
+     "vagas": 36,
+     "erro": null
+    }
+   },
+   "camadas": {
+    "brutas": 244,
+    "camada0_data": 164,
+    "novas": 163,
+    "camada1_keyword": 13,
+    "camada2_ia_avaliadas": 13,
+    "camada2_ia_aprovadas": 0,
+    "enviadas": 0
+   },
+   "ia": {
+    "ativa": true,
+    "chamadas": 13,
+    "falhas": 1,
+    "erros_429": 0,
+    "ultimo_erro": "resposta ilegivel",
+    "avaliacoes": [
+     {
+      "titulo": "[Recife - Híbrido] AI Engineer Jr. · Python & AI Agents na hsnlabs",
+      "empresa": "GitHub (backend-br/vagas)",
+      "fonte": "GitHub (backend-br/vagas)",
+      "url": "https://github.com/backend-br/vagas/issues/12507",
+      "nota": 2,
+      "aprovada": false,
+      "motivo": "A vaga exige presencial em Recife e experiencia previa de 1 a 2 anos, alem de LangGraph obrigatorio.",
+      "ia_ok": true
+     },
+     {
+      "titulo": "MJV Tecnologia e Inovação 3.8 ★ Analista de Vibe Coding Trabalho remoto Candidatura rápida",
+      "empresa": "Glassdoor",
+      "fonte": "E-mail (Glassdoor)",
+      "url": "https://www.glassdoor.com.br/partner/jobListing.htm?pos=101&ao=1136043&s=58&guid=000001a271f320839a9760995b16e5ac&src=GD_JOB_AD&t=MJA&vt=e&ja=420945408&uido=0EFFBC2B3084FBAD134D21650C9089E9&ea=1&cs=1_07edc3b4&cb=1797209633944&jobListingId=1010352162801&jrtk=5-yul1-0-1k9p0lcbg294s006-7970bbea8f9540ba--cidb8UVgFjr_2wXNS4nR2Lj22YGndEwjvQwC2PZsSKLLCpEBWz6y_lOK2QZqRTDNJdBvYl6qtN4y1O4LOMmpRjempScDutifzeC4aTN5AxdLeANXA6MuKCD-yzI_xGnUQvyD4t7CZh63eTNhfOsRyyYX42GOU_65huxr8gzribF2AWeRDd0mmEzk9rTbc0xcKkL40mEHXHV5BQltU9q0cQ%3D%3D&tgt=GD_JOB_VIEW&utm_medium=email&utm_source=jobalert&utm_campaign=jobAlertAlert&utm_content=ja-jobpos1-age2d-1010352162801&utm_term=jasublinelenvar&ja=420945408",
+      "nota": 2,
+      "aprovada": false,
+      "motivo": "A descricao da vaga contem um agregador misturado com posicoes incompatíveis, como Especialista e Sênior em Java, sem uma vaga de júnior clara.",
+      "ia_ok": true
+     },
+     {
+      "titulo": "CI&T 4.1 ★ [Job 33028] [MID AI Engineer] Foco em Criação e Orquestração de Agentes (Agenti",
+      "empresa": "Glassdoor",
+      "fonte": "E-mail (Glassdoor)",
+      "url": "https://www.glassdoor.com.br/partner/jobListing.htm?pos=102&ao=1136043&s=58&guid=000001a271f320839a9760995b16e5ac&src=GD_JOB_AD&t=MJA&vt=e&ja=420945408&uido=0EFFBC2B3084FBAD134D21650C9089E9&ea=1&cs=1_74ba24c2&cb=1797209633944&jobListingId=1010351041508&jrtk=5-yul1-0-1k9p0lcbg294s006-eca2a7eee24f9f74--cidb8UVgFjr_2wXNS4nR2Lj22YGndEwjvQwC2PZsSKJrrxDPQKIqTYJx52rayYbdBvMnwS1PMN5kgB-vPl5E1qIv-RwMnO0NR_tZP7FeFa3izrbDwIs7RJdj9nxbEQrY7td6kxe9oETvBLpdvD3L65wkn7Fy9ZvkifW1cyR9B9YkHOVXqIo9hAiLeU2fSyfrJ46eHcHLutxiq5ey6z222A%3D%3D&tgt=GD_JOB_VIEW&utm_medium=email&utm_source=jobalert&utm_campaign=jobAlertAlert&utm_content=ja-jobpos2-age3d-1010351041508&utm_term=jasublinelenvar&ja=420945408",
+      "nota": 0,
+      "aprovada": false,
+      "motivo": "A vaga exige nível pleno (MID AI Engineer) e foco em agentes em produção, além de ser um agregador genérico de vagas na descrição.",
+      "ia_ok": true
+     },
+     {
+      "titulo": "Grupo Boticário 4.1 ★ PESSOA DESENVOLVEDORA BACKEND NODEJS ESPECIALISTA I VENDA DIRETA Tra",
+      "empresa": "Glassdoor",
+      "fonte": "E-mail (Glassdoor)",
+      "url": "https://www.glassdoor.com.br/partner/jobListing.htm?pos=103&ao=1136043&s=58&guid=000001a271f320839a9760995b16e5ac&src=GD_JOB_AD&t=MJA&vt=e&ja=420945408&uido=0EFFBC2B3084FBAD134D21650C9089E9&cs=1_52c4d553&cb=1797209633944&jobListingId=1010349920072&jrtk=5-yul1-0-1k9p0lcbg294s006-5ee390834299e206--cidb8UVgFjr_2wXNS4nR2Lj22YGndEwjvQwC2PZsSKLotjCtv7hKAPicXD4iuOP7Ab9ru2l7jqs71UiG11HuBzax3wTMigtcCqfF-pmeDYhTUZBC8zV3jWmsPmBFlNtb5ybEU8CTRfbb625Xwum3F9pAX9kyfRi65VYBcM0fCpa-yGDQHW7HL1mrgcNjqHL3vDo-cPje91e4M1BvwSRk0A%3D%3D&tgt=GD_JOB_VIEW&utm_medium=email&utm_source=jobalert&utm_campaign=jobAlertAlert&utm_content=ja-jobpos3-age4d-1010349920072&utm_term=jasublinelenvar&ja=420945408",
+      "nota": 0,
+      "aprovada": false,
+      "motivo": "A vaga exige nível de especialista, sendo incompatível com o perfil júnior.",
+      "ia_ok": true
+     },
+     {
+      "titulo": "Flash 4.1 ★ Especialista de Data Science Trabalho remoto Candidatura rápida 4 dia(s)",
+      "empresa": "Glassdoor",
+      "fonte": "E-mail (Glassdoor)",
+      "url": "https://www.glassdoor.com.br/partner/jobListing.htm?pos=104&ao=1136043&s=58&guid=000001a271f320839a9760995b16e5ac&src=GD_JOB_AD&t=MJA&vt=e&ja=420945408&uido=0EFFBC2B3084FBAD134D21650C9089E9&ea=1&cs=1_1d7257de&cb=1797209633944&jobListingId=1010349921614&jrtk=5-yul1-0-1k9p0lcbg294s006-469a17c0a2be1349--cidb8UVgFjr_2wXNS4nR2Lj22YGndEwjvQwC2PZsSKKl4QNJVmiY8BFBCS8cP3N-fsZ4LpsAYd75QfQHCuSA-p01RlmWkQYCgwz97zfOlzSc9qTEs6R3uT1DP9Wa1VWzAZQ1phGQ_UZJRl11y3fUyb1QhY3Q0cMD5R0c4L9dnNH6L_8kUwhBvnU1PRQhLcR4Dztu3iWqoL4xulATpJ30Lw%3D%3D&tgt=GD_JOB_VIEW&utm_medium=email&utm_source=jobalert&utm_campaign=jobAlertAlert&utm_content=ja-jobpos4-age4d-1010349921614&utm_term=jasublinelenvar&ja=420945408",
+      "nota": 0,
+      "aprovada": false,
+      "motivo": "A vaga exige senioridade de Especialista, o que e incompativel com o perfil junior do candidato.",
+      "ia_ok": true
+     },
+     {
+      "titulo": "Kunumi 4.7 ★ Especialista de Controladoria Trabalho remoto 4 dia(s)",
+      "empresa": "Glassdoor",
+      "fonte": "E-mail (Glassdoor)",
+      "url": "https://www.glassdoor.com.br/partner/jobListing.htm?pos=105&ao=1136043&s=58&guid=000001a271f320839a9760995b16e5ac&src=GD_JOB_AD&t=MJA&vt=e&ja=420945408&uido=0EFFBC2B3084FBAD134D21650C9089E9&cs=1_619b3528&cb=1797209633944&jobListingId=1010349850152&jrtk=5-yul1-0-1k9p0lcbg294s006-40a990fbd8894888--cidb8UVgFjr_2wXNS4nR2Lj22YGndEwjvQwC2PZsSKI9Li0Q6mnyMbsWZlE9y-L-Vzu4beOOIYZOpToOyYGxhLf_EFpZzwYDfWy6Mz_VcSfFmz1ywx_wzmLVX2g6epWKxnIyBDGVoQuQOh103aQtv8z7b9HxvAh-21UopjeZwix6F-QN-lfCm6dEOyZ0C7ek7e8LHasEiPSnou3fjqvKlQ%3D%3D&tgt=GD_JOB_VIEW&utm_medium=email&utm_source=jobalert&utm_campaign=jobAlertAlert&utm_content=ja-jobpos5-age4d-1010349850152&utm_term=jasublinelenvar&ja=420945408",
+      "nota": 0,
+      "aprovada": false,
+      "motivo": "A vaga exige nivel de especialista em controladoria, o que e incompativel com o perfil de desenvolvedor junior.",
+      "ia_ok": true
+     },
+     {
+      "titulo": "Jobbol 4.3 ★ SUBGERENTE DE LOJA (Varejão Supermercados) Trabalho remoto 3 dia(s)",
+      "empresa": "Glassdoor",
+      "fonte": "E-mail (Glassdoor)",
+      "url": "https://www.glassdoor.com.br/partner/jobListing.htm?pos=106&ao=1136043&s=58&guid=000001a271f320839a9760995b16e5ac&src=GD_JOB_AD&t=MJA&vt=e&ja=420945408&uido=0EFFBC2B3084FBAD134D21650C9089E9&cs=1_6a602378&cb=1797209633945&jobListingId=1010350036859&jrtk=5-yul1-0-1k9p0lcbg294s006-10850b35b7de7a9d--cidb8UVgFjr_2wXNS4nR2Lj22YGndEwjvQwC2PZsSKIX3yAqKGQeU_9-PFFsC8G3_uiLGeBDGzEqggbyDXoHjY6Dtjp_bVEfmVtJMc5s1DJmTCHGyzIKU3tIQ45Dh5QE7R9ACgx3lgCEccZSLhJOQeZiz64JzR7yKBNclt1VLzYNs4dQMvxjRgvplyCpj6H_lKeY2DU3GN5jQ5xIOUTWFw%3D%3D&tgt=GD_JOB_VIEW&utm_medium=email&utm_source=jobalert&utm_campaign=jobAlertAlert&utm_content=ja-jobpos6-age3d-1010350036859&utm_term=jasublinelenvar&ja=420945408",
+      "nota": 0,
+      "aprovada": false,
+      "motivo": "A lista de vagas agrupa várias posições incompatíveis, como Subgerente e Especialista, sem nenhuma vaga de desenvolvimento júnior aderente.",
+      "ia_ok": true
+     },
+     {
+      "titulo": "LBCA - Lee, Brock, Camargo Advogados Advogado(a) Contencioso Cível / Consumidor Trabalho r",
+      "empresa": "Glassdoor",
+      "fonte": "E-mail (Glassdoor)",
+      "url": "https://www.glassdoor.com.br/partner/jobListing.htm?pos=107&ao=1136043&s=58&guid=000001a271f320839a9760995b16e5ac&src=GD_JOB_AD&t=MJA&vt=e&ja=420945408&uido=0EFFBC2B3084FBAD134D21650C9089E9&cs=1_d277521f&cb=1797209633945&jobListingId=1010348692178&jrtk=5-yul1-0-1k9p0lcbg294s006-0e13926a33500841--cidb8UVgFjr_2wXNS4nR2Lj22YGndEwjvQwC2PZsSKKIHBCEeTtVHKG6wiuWYfNY6JjZB1zGBsypqUSaJpl5xx1OpwHAowp6QSPG6EsFRzlRoOORQScf_jNFE0cwT7O4SPRVulzwo1Z3Q-BBwWUUWV2b4U0gjKkoOeEfgE2QF6g46lrz1AA4ZivWHvpGv0zDbp1mHYRRzLnUD17mMfkANw%3D%3D&tgt=GD_JOB_VIEW&utm_medium=email&utm_source=jobalert&utm_campaign=jobAlertAlert&utm_content=ja-jobpos7-age5d-1010348692178&utm_term=jasublinelenvar&ja=420945408",
+      "nota": 0,
+      "aprovada": false,
+      "motivo": "Vaga para Advogado(a), totalmente fora do perfil de desenvolvedor de software.",
+      "ia_ok": true
+     },
+     {
+      "titulo": "ConstruMarket 4.3 ★ Assistente de Marketing Trabalho remoto 12 dia(s)",
+      "empresa": "Glassdoor",
+      "fonte": "E-mail (Glassdoor)",
+      "url": "https://www.glassdoor.com.br/partner/jobListing.htm?pos=108&ao=1136043&s=58&guid=000001a271f320839a9760995b16e5ac&src=GD_JOB_AD&t=MJA&vt=e&ja=420945408&uido=0EFFBC2B3084FBAD134D21650C9089E9&cs=1_84898d05&cb=1797209633945&jobListingId=1010342061745&jrtk=5-yul1-0-1k9p0lcujh77m800-9205eaf7327e9d1e--DVdTWiMGZbNPs25pRKJLe1YrCQVHAa2m1YmJB1DMXMom9PjYSUZA-Nq1AlR1SwYfAtpR-4CBkTWgqh6ACTHnThj_Eyc8fKCKCxw5KwbSEo7iQ49J-MGO5fYx_E1nLJGITjEKmcpQhj91cWRtPOYSBWtZEdyYNPe6kWQBF46lRe8ebW1mA7smH6R61nVVkw_8zWEbP4i6uG2Rb7J98JBR5g%3D%3D&tgt=GD_JOB_VIEW&utm_medium=email&utm_source=jobalert&utm_campaign=jobAlertAlert&utm_content=ja-jobpos8-age12d-1010342061745&utm_term=jasublinelenvar&ja=420945408",
+      "nota": 0,
+      "aprovada": false,
+      "motivo": "A pagina contem apenas um agregador/lista de vagas heterogeneas e nao uma vaga especifica para o perfil.",
+      "ia_ok": true
+     },
+     {
+      "titulo": "Nasajon Sistemas 4.3 ★ Assistente de Contas a Receber Trabalho remoto 11 dia(s)",
+      "empresa": "Glassdoor",
+      "fonte": "E-mail (Glassdoor)",
+      "url": "https://www.glassdoor.com.br/partner/jobListing.htm?pos=109&ao=1136043&s=58&guid=000001a271f320839a9760995b16e5ac&src=GD_JOB_AD&t=MJA&vt=e&ja=420945408&uido=0EFFBC2B3084FBAD134D21650C9089E9&cs=1_dbfd2434&cb=1797209633945&jobListingId=1010343236817&jrtk=5-yul1-0-1k9p0lcujh77m800-830a07a88eaf5c22--DVdTWiMGZbNPs25pRKJLe1YrCQVHAa2m1YmJB1DMXMqCUAGX-g-HDrDl61C72x4Kct8LOEucj-4sUYlGiiwY1tFwF_qPzgoPjQ4f2TsW07wP0deJC6O7BoTbNrNDsaYJQ_ffK3F8JdDxuOjAsMy-f7h0mnBERlb0Rta8UUFdAu9b27ZX7Gc0NXYAQFGelbzgH6EceoGpwiKhs00u45l-vQ%3D%3D&tgt=GD_JOB_VIEW&utm_medium=email&utm_source=jobalert&utm_campaign=jobAlertAlert&utm_content=ja-jobpos9-age11d-1010343236817&utm_term=jasublinelenvar&ja=420945408",
+      "nota": 0,
+      "aprovada": false,
+      "motivo": "A vaga de Assistente de Contas a Receber na Nasajon Sistemas nao corresponde ao perfil de desenvolvedor full stack junior do candidato.",
+      "ia_ok": true
+     },
+     {
+      "titulo": "NTCONSULT 4.2 ★ Desenvolvimento Back-end Java/Kotlin Sênior com I.A. Trabalho remoto Candi",
+      "empresa": "Glassdoor",
+      "fonte": "E-mail (Glassdoor)",
+      "url": "https://www.glassdoor.com.br/partner/jobListing.htm?pos=110&ao=1136043&s=58&guid=000001a271f320839a9760995b16e5ac&src=GD_JOB_AD&t=MJA&vt=e&ja=420945408&uido=0EFFBC2B3084FBAD134D21650C9089E9&ea=1&cs=1_b1c4bd35&cb=1797209633945&jobListingId=1010343204319&jrtk=5-yul1-0-1k9p0lcujh77m800-0756492b2db8a86d--DVdTWiMGZbNPs25pRKJLe1YrCQVHAa2m1YmJB1DMXMqG53-53HanH0zzTeH_WrY7WB0GiyoUvDTyc_dG1oa-SAUwy7ic0jV5ybVskjadMUNOqJWa2ReBoaJlRK7oha1Ws-WgNh96ZSYlcBF5NA0sGppm8JKPkHGyhkIHk61tW-t_A9FjowvTTNC5hbD-far4tneJ23UFWYYVwsSH7YKbZg%3D%3D&tgt=GD_JOB_VIEW&utm_medium=email&utm_source=jobalert&utm_campaign=jobAlertAlert&utm_content=ja-jobpos10-age11d-1010343204319&utm_term=jasublinelenvar&ja=420945408",
+      "nota": 0,
+      "aprovada": false,
+      "motivo": "A vaga exige senioridade Sênior e tecnologia Java/Kotlin, incompatíveis com o perfil júnior.",
+      "ia_ok": true
+     },
+     {
+      "titulo": "Mirante Tecnologia 3.9 ★ Desenvolvedor Java Backend Sênior Trabalho remoto 9 dia(s)",
+      "empresa": "Glassdoor",
+      "fonte": "E-mail (Glassdoor)",
+      "url": "https://www.glassdoor.com.br/partner/jobListing.htm?pos=111&ao=1136043&s=58&guid=000001a271f320839a9760995b16e5ac&src=GD_JOB_AD&t=MJA&vt=e&ja=420945408&uido=0EFFBC2B3084FBAD134D21650C9089E9&cs=1_59e307dc&cb=1797209633945&jobListingId=1010345367275&jrtk=5-yul1-0-1k9p0lcujh77m800-ea41d00b7178d685--DVdTWiMGZbNPs25pRKJLe1YrCQVHAa2m1YmJB1DMXMqGLXS4_x7yIlzHSAn0Ul1IFp2k8G2-1n1tepcP-HPSARuQwQknU0yvuMav8VPLpIHtwNdpHonP7tRNcq2PN7xFwAz5-xX4NL4oSx9_UpzchsNrsMEscu2lRUJJtAn2my7xBOJZDrRXuQzmTcgbzGfk61m2icz5DX4p9s9fl_Cnmg%3D%3D&tgt=GD_JOB_VIEW&utm_medium=email&utm_source=jobalert&utm_campaign=jobAlertAlert&utm_content=ja-jobpos11-age9d-1010345367275&utm_term=jasublinelenvar&ja=420945408",
+      "nota": 0,
+      "aprovada": false,
+      "motivo": "A vaga exige senioridade Sênior e stack em Java, o que é incompatível com o perfil.",
+      "ia_ok": true
+     },
+     {
+      "titulo": "Cogna 4.3 ★ ASSISTENTE COORDENACAO - SÃO PAULO/SP Trabalho remoto 9 dia(s)",
+      "empresa": "Glassdoor",
+      "fonte": "E-mail (Glassdoor)",
+      "url": "https://www.glassdoor.com.br/partner/jobListing.htm?pos=112&ao=1136043&s=58&guid=000001a271f320839a9760995b16e5ac&src=GD_JOB_AD&t=MJA&vt=e&ja=420945408&uido=0EFFBC2B3084FBAD134D21650C9089E9&cs=1_bffea5f7&cb=1797209633945&jobListingId=1010345102757&jrtk=5-yul1-0-1k9p0lcujh77m800-6e2b7219e0fee031--DVdTWiMGZbNPs25pRKJLe1YrCQVHAa2m1YmJB1DMXMpJd41MTPRmB40lugIZfXmSkOa9ZAX_GeXLVRbNInCj42m9W5Q4XbsDT69Veq6wJFxaDdFsdsH5J3uAwjVUuIshhbyytxmDgZubcZDwSzCYtuiuJdmKtFAcndWpPKOb1dG80CwUTYTVx7GTtgpYfJhDW1eMmyHx2ErwT7FHHs1YAw%3D%3D&tgt=GD_JOB_VIEW&utm_medium=email&utm_source=jobalert&utm_campaign=jobAlertAlert&utm_content=ja-jobpos12-age9d-1010345102757&utm_term=jasublinelenvar&ja=420945408",
+      "nota": 0,
+      "aprovada": false,
+      "motivo": "resposta da IA ilegivel, vaga retida para a proxima execucao",
+      "ia_ok": false
      }
     ]
    },
