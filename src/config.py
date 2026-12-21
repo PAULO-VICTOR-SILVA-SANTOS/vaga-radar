@@ -12,7 +12,10 @@ import os
 USE_AI = os.getenv("USE_AI", "true").lower() == "true"
 
 # Nota minima (0-10) dada pela IA para a vaga ser notificada.
-NOTA_MINIMA = int(os.getenv("NOTA_MINIMA", "6"))
+# Piso fixo de 8 (decisao do Paulo, dez/2026): so chegam vagas 8, 9 ou 10.
+# Mesmo que a variavel NOTA_MINIMA do GitHub esteja menor, vale o piso.
+NOTA_PISO = 8
+NOTA_MINIMA = max(NOTA_PISO, int(os.getenv("NOTA_MINIMA", str(NOTA_PISO))))
 
 # ---------------------------------------------------------------------------
 # CAMADA 0 - FILTRO POR DATA (vaga fresca, sem vaga expirada)
@@ -348,6 +351,14 @@ EMAIL_REMETENTES = [
     "remotar.com.br",      # Focado em vagas remotas no Brasil
     "programathor.com.br", # Vagas de tecnologia/desenvolvimento
     "micro1.ai",           # Plataforma de vagas globais/IA
+    "glassdoor.com",       # Alertas do Glassdoor ("noreply@glassdoor.com")
+]
+
+# Alertas que chegam no Hotmail e sao ENCAMINHADOS para o Gmail aparecem com
+# o Hotmail como remetente. Destes remetentes, o e-mail so e lido se o corpo
+# citar uma das plataformas acima (ex: "jobalerts-noreply@linkedin.com").
+EMAIL_ENCAMINHADORES = [
+    "paulinhovictor85@hotmail.com",
 ]
 
 # ---------------------------------------------------------------------------
