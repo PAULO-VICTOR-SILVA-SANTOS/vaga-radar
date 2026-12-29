@@ -111,6 +111,22 @@ def _limpar_html(html_bruto):
     return re.sub(r"\s+", " ", texto).strip()
 
 
+_REGEX_LINKEDIN_JOB_ID = (
+    re.compile(r"/jobs/view/(\d+)"),
+    re.compile(r"[?&](?:currentJobId|jobId)=(\d+)"),
+)
+
+
+def _id_vaga_linkedin(link):
+    """ID numerico da vaga dentro de um link do LinkedIn, ou None se o
+    link nao aponta pra uma vaga (e sim pra outra pagina do LinkedIn)."""
+    for regex in _REGEX_LINKEDIN_JOB_ID:
+        match = regex.search(link)
+        if match:
+            return match.group(1)
+    return None
+
+
 _TEXTOS_LINK_GENERICOS = {
     "ver vaga", "veja a vaga", "ver a vaga", "candidate-se", "candidatar-se",
     "candidate-se agora", "apply now", "apply", "view job", "see job",
@@ -162,6 +178,18 @@ def _extrair_links(html_bruto, texto_puro):
         minusculo = link.lower()
         if any(r in minusculo for r in ruido):
             continue
+
+        # O alerta do LinkedIn traz, no mesmo e-mail, varios links que NAO
+        # sao a vaga: "gerenciar alertas", propaganda do Premium, widgets
+        # etc. A lista de ruido acima nao cobre isso (sao paginas legitimas
+        # do proprio linkedin.com, so que nao sao a vaga). Como todo link
+        # de vaga real do LinkedIn carrega o ID da vaga no path ou na query
+        # (/jobs/view/<id> ou ?currentJobId=<id>), qualquer link do
+        # linkedin.com que NAO tenha esse ID e descartado aqui - evita que
+        # esse tipo de link vire uma "vaga" falsa avaliada pela IA.
+        if "linkedin.com" in minusculo and _id_vaga_linkedin(link) is None:
+            continue
+
         link = link.rstrip(").,;'\"")
         if link in vistos:
             continue
@@ -203,11 +231,9 @@ def _url_canonica(link):
     minusculo = link.lower()
 
     if "linkedin.com" in minusculo:
-        match = re.search(r"/jobs/view/(\d+)", link) or re.search(
-            r"[?&](?:currentJobId|jobId)=(\d+)", link
-        )
-        if match:
-            return f"linkedin:{match.group(1)}"
+        id_vaga = _id_vaga_linkedin(link)
+        if id_vaga:
+            return f"linkedin:{id_vaga}"
 
     sem_fragmento = link.split("#", 1)[0]
     sem_query = sem_fragmento.split("?", 1)[0]
