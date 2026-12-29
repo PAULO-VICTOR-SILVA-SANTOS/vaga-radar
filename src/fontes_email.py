@@ -183,8 +183,39 @@ def _titulo_do_link(texto_link, assunto):
     return assunto[:200] or "Vaga por e-mail"
 
 
-def _fazer_id(texto):
-    return hashlib.sha1(texto.encode("utf-8")).hexdigest()[:16]
+def _url_canonica(link):
+    """
+    Reduz o link ao que realmente identifica a vaga, descartando parametros
+    de rastreio voláteis.
+
+    Alertas por e-mail (sobretudo o LinkedIn) usam um link de rastreio
+    diferente A CADA E-MAIL mesmo quando e a MESMA vaga (trackingId, refId,
+    trk etc. mudam, o destino nao). Se o ID de deduplicacao usasse o link
+    cru, a mesma vaga voltaria a cada novo alerta - e foi exatamente isso
+    que aconteceu: 7 e-mails do LinkedIn pra mesma vaga viraram 7 "vagas"
+    diferentes, enviadas todas na mesma execucao.
+
+    LinkedIn: a URL sempre traz o ID numerico da vaga no path
+    ("/jobs/view/4015384721/..."), que e estavel - e isso que usamos.
+    Outras fontes: removemos query string e fragmento (onde mora a maior
+    parte do rastreio) e ficamos com esquema+dominio+caminho.
+    """
+    minusculo = link.lower()
+
+    if "linkedin.com" in minusculo:
+        match = re.search(r"/jobs/view/(\d+)", link) or re.search(
+            r"[?&](?:currentJobId|jobId)=(\d+)", link
+        )
+        if match:
+            return f"linkedin:{match.group(1)}"
+
+    sem_fragmento = link.split("#", 1)[0]
+    sem_query = sem_fragmento.split("?", 1)[0]
+    return sem_query.rstrip("/").lower()
+
+
+def _fazer_id(link):
+    return hashlib.sha1(_url_canonica(link).encode("utf-8")).hexdigest()[:16]
 
 
 def _identificar_plataforma(remetente, links):
