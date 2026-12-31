@@ -5,37 +5,37 @@
    "RemoteOK": {
     "zeros_seguidos": 0,
     "erros_seguidos": 0,
-    "ultimo_ok": "2026-12-31T00:22:55.871593+00:00"
+    "ultimo_ok": "2026-12-31T07:46:23.374763+00:00"
    },
    "Remotive": {
     "zeros_seguidos": 0,
     "erros_seguidos": 0,
-    "ultimo_ok": "2026-12-31T00:22:55.871593+00:00"
+    "ultimo_ok": "2026-12-31T07:46:23.374763+00:00"
    },
    "WeWorkRemotely": {
     "zeros_seguidos": 0,
     "erros_seguidos": 0,
-    "ultimo_ok": "2026-12-31T00:22:55.871593+00:00"
+    "ultimo_ok": "2026-12-31T07:46:23.374763+00:00"
    },
    "Himalayas": {
     "zeros_seguidos": 0,
     "erros_seguidos": 0,
-    "ultimo_ok": "2026-12-31T00:22:55.871593+00:00"
+    "ultimo_ok": "2026-12-31T07:46:23.374763+00:00"
    },
    "GitHub (frontendbr/vagas)": {
     "zeros_seguidos": 0,
     "erros_seguidos": 0,
-    "ultimo_ok": "2026-12-31T00:22:55.871593+00:00"
+    "ultimo_ok": "2026-12-31T07:46:23.374763+00:00"
    },
    "GitHub (react-brasil/vagas)": {
     "zeros_seguidos": 0,
     "erros_seguidos": 0,
-    "ultimo_ok": "2026-12-31T00:22:55.871593+00:00"
+    "ultimo_ok": "2026-12-31T07:46:23.374763+00:00"
    },
    "GitHub (backend-br/vagas)": {
     "zeros_seguidos": 0,
     "erros_seguidos": 0,
-    "ultimo_ok": "2026-12-31T00:22:55.871593+00:00"
+    "ultimo_ok": "2026-12-31T07:46:23.374763+00:00"
    },
    "GitHub (vuejs-br/vagas)": {
     "zeros_seguidos": 11,
@@ -45,12 +45,12 @@
    "GitHub (androiddevbr/vagas)": {
     "zeros_seguidos": 0,
     "erros_seguidos": 0,
-    "ultimo_ok": "2026-12-31T00:22:55.871593+00:00"
+    "ultimo_ok": "2026-12-31T07:46:23.374763+00:00"
    },
    "GitHub (nodejsdevbr/vagas)": {
     "zeros_seguidos": 0,
     "erros_seguidos": 0,
-    "ultimo_ok": "2026-12-31T00:22:55.871593+00:00"
+    "ultimo_ok": "2026-12-31T07:46:23.374763+00:00"
    },
    "Programathor": {
     "zeros_seguidos": 0,
@@ -60,7 +60,7 @@
    "E-mail": {
     "zeros_seguidos": 0,
     "erros_seguidos": 0,
-    "ultimo_ok": "2026-12-31T00:22:55.871593+00:00"
+    "ultimo_ok": "2026-12-31T07:46:23.374763+00:00"
    }
   },
   "ia": {
@@ -69,71 +69,6 @@
   "alertas": {}
  },
  "execucoes": [
-  {
-   "inicio": "2026-10-17T21:16:49.891968+00:00",
-   "duracao_s": 78.7,
-   "fontes": {
-    "RemoteOK": {
-     "vagas": 99,
-     "erro": null
-    },
-    "Remotive": {
-     "vagas": 13,
-     "erro": null
-    },
-    "WeWorkRemotely": {
-     "vagas": 25,
-     "erro": null
-    },
-    "Himalayas": {
-     "vagas": 20,
-     "erro": null
-    },
-    "GitHub (frontendbr/vagas)": {
-     "vagas": 19,
-     "erro": null
-    },
-    "GitHub (react-brasil/vagas)": {
-     "vagas": 7,
-     "erro": null
-    },
-    "GitHub (backend-br/vagas)": {
-     "vagas": 30,
-     "erro": null
-    },
-    "GitHub (androiddevbr/vagas)": {
-     "vagas": 3,
-     "erro": null
-    },
-    "GitHub (nodejsdevbr/vagas)": {
-     "vagas": 3,
-     "erro": null
-    },
-    "E-mail": {
-     "vagas": 12,
-     "erro": null
-    }
-   },
-   "camadas": {
-    "brutas": 230,
-    "camada0_data": 165,
-    "novas": 163,
-    "camada1_keyword": 15,
-    "camada2_ia_avaliadas": 15,
-    "camada2_ia_aprovadas": 3,
-    "enviadas": 3
-   },
-   "ia": {
-    "ativa": true,
-    "chamadas": 15,
-    "falhas": 0,
-    "erros_429": 0,
-    "ultimo_erro": null,
-    "avaliacoes": []
-   },
-   "avisos": [],
-   "erro_fatal": null
-  },
   {
    "inicio": "2026-10-18T00:40:54.189008+00:00",
    "duracao_s": 60.0,
@@ -11183,18 +11118,7 @@
     "falhas": 0,
     "erros_429": 0,
     "ultimo_erro": null,
-    "avaliacoes": [
-     {
-      "titulo": "[Remoto] Desenvolvedor(a) Full Stack – IA (Python / LangGraph) na Coodesh",
-      "empresa": "GitHub (frontendbr/vagas)",
-      "fonte": "GitHub (frontendbr/vagas)",
-      "url": "https://github.com/frontendbr/vagas/issues/8581",
-      "nota": 3,
-      "aprovada": false,
-      "motivo": "A vaga exige experiencia profissional previa com desenvolvimento back-end e LLMs em producao, o que o candidato ainda nao possui.",
-      "ia_ok": true
-     }
-    ]
+    "avaliacoes": []
    },
    "avisos": [],
    "erro_fatal": null
@@ -31988,6 +31912,242 @@
       "nota": 0,
       "aprovada": false,
       "motivo": "Trata-se de um e-mail de encerramento de processo seletivo (rejeicao) e inclusao em banco de talentos, nao sendo uma vaga ativa para aplicacao.",
+      "ia_ok": true
+     }
+    ]
+   },
+   "avisos": [],
+   "erro_fatal": null
+  },
+  {
+   "inicio": "2026-12-31T07:44:04.839166+00:00",
+   "duracao_s": 138.5,
+   "fontes": {
+    "RemoteOK": {
+     "vagas": 100,
+     "erro": null
+    },
+    "Remotive": {
+     "vagas": 10,
+     "erro": null
+    },
+    "WeWorkRemotely": {
+     "vagas": 25,
+     "erro": null
+    },
+    "Himalayas": {
+     "vagas": 20,
+     "erro": null
+    },
+    "GitHub (frontendbr/vagas)": {
+     "vagas": 10,
+     "erro": null
+    },
+    "GitHub (react-brasil/vagas)": {
+     "vagas": 7,
+     "erro": null
+    },
+    "GitHub (backend-br/vagas)": {
+     "vagas": 30,
+     "erro": null
+    },
+    "GitHub (androiddevbr/vagas)": {
+     "vagas": 1,
+     "erro": null
+    },
+    "GitHub (nodejsdevbr/vagas)": {
+     "vagas": 1,
+     "erro": null
+    },
+    "E-mail": {
+     "vagas": 71,
+     "erro": null
+    }
+   },
+   "camadas": {
+    "brutas": 221,
+    "camada0_data": 65,
+    "novas": 65,
+    "camada1_keyword": 17,
+    "camada2_ia_avaliadas": 17,
+    "camada2_ia_aprovadas": 0,
+    "enviadas": 0
+   },
+   "ia": {
+    "ativa": true,
+    "chamadas": 17,
+    "falhas": 0,
+    "erros_429": 0,
+    "ultimo_erro": null,
+    "avaliacoes": [
+     {
+      "titulo": "STEEL PRIME Assistente Administrativo E-commerce Curitiba R$ 2 mil (estimativa da empresa)",
+      "empresa": "Glassdoor",
+      "fonte": "E-mail (Glassdoor)",
+      "url": "https://www.glassdoor.com.br/partner/jobListing.htm?pos=101&ao=1110586&s=58&guid=000001a2ca91686da244816134883ba1&src=GD_JOB_AD&t=MJA&vt=e&ja=429900633&uido=0EFFBC2B3084FBAD134D21650C9089E9&ea=1&cs=1_c2662ec9&cb=1798695245893&jobListingId=1010363847929&cpc=9908D8D4413DBB8A&jrtk=5-yul1-0-1kb59elpsjn16801-1e418b607a308558---6NYlbfkN0AI3C8bzcQgM_h-w1Q--ii52qBiIvGwz_Qy_CndC7YyKpa2IfzG7IlP66ZLgnKtNd9wB7PLkrhjGngbQixAZK_kW1ArXcr6WKwg7CQ7uTuXiBOtfy5oeKy0ciBW-Z4HfDmcYnKQAD7Xc3N1lrzdq87fzmHk8u-qTH-dvbqGYpSqBB0hgp_EiKRmViuR4-lRP-6GzW-m0zvw4YnzlsvcI-5WdVr-SKYsMDIfnSd9uY5CJi7iSADY7Pwe3aaTIeKBNxieGyowI96xbWVvgEcYuyc3L3M7nzSRH0MGYldUAjcWmzsJiXppNtOdlOt6BEQ4umKfDxsWxIaEtMEmS6psfXGmffDQllMYyFVa_-JzCvvlOB7zvkccAYK8IyDsSI3AQuJuecBYUnogfeLz5Dfiq7hD4qcXC5SAZQ6DZSoBfR4GJ40aEP6AndsBuyKWla0DhkVuoAkCxD31PH4f1J_PpseWaq4Sfg19hnSV9AKnR9JWF2jJNq3rzvFRXw3mUWfdMDRqFZBG8xt_c8M0BNL1imjExRsK-_v27-IWwmnLPtcpqcD24iif5QmyzAneIYhl8_BXJLHFeTqaP4I7uj8x8s1eyg8Gy0_5Kx9IZRFfaorYFTpWYZtWdLl7Dmj2Z2teBVSO866hRcc6IE3FXPVjpOwgHdinR85NKnqrGbuVBOyHJqRujDW1rYR-mbVMhuB7Lhtrd1eANjJ44GddBv1Fhwgl7ZxhwSwH0o1m2JUCOoGJ-o2yD8wtNPR1D0NDkL_yehDNWCVrcqjGcYxYNlYydeQxkqYxqiLrfYSafLyIZD4wYB1cNoQkpw3YCGSsvOtZsImU_Oa8hMmKuNnd_TLakatFn6ybDrAeMWhnpaU-giyvari99tpDGomDuJuTCqKF1rVk112_nVfHfsR0vfKvi2zzh3if6Iw-gWW3bz-KjowOBoSCp1bQJVHId2i9TPOGqOqYfCJ5xs9zeUMbFe8sN_tsJ89KKrK9RMz8xlqnLt-gUQ%3D%3D&tgt=GD_JOB_VIEW&utm_medium=email&utm_source=jobalert&utm_campaign=jobAlertAlert&utm_content=ja-jobpos1-age5d-1010363847929&utm_term=jasublinelenvar&ja=429900633",
+      "nota": 0,
+      "aprovada": false,
+      "motivo": "A vaga trata-se de um agregador de multiplas posicoes em varias cidades incompatíveis com o perfil e localizacao.",
+      "ia_ok": true
+     },
+     {
+      "titulo": "Ver mais vagas",
+      "empresa": "Glassdoor",
+      "fonte": "E-mail (Glassdoor)",
+      "url": "https://www.glassdoor.com.br/Vaga/trabalho-remoto-brasil-vagas-SRCH_IL.0,22_IS12226.htm?sc.occupationParam=engenheiro%28a%29+de+software+back-end&ja=421437797&uvk=oapiOgrr:5s1WMmNClg02jeHmAZ5CCA&utm_medium=email&utm_source=jobalert&utm_campaign=jobAlertAlert&utm_content=ja-ja-alljobs-JACTABOTTOM&utm_term=jasublinelenvar",
+      "nota": 0,
+      "aprovada": false,
+      "motivo": "A descricao lista apenas vagas seniores, plenas e focadas em .NET, que sao incompativeis com o perfil junior.",
+      "ia_ok": true
+     },
+     {
+      "titulo": "Novas vagas: Trabalho remoto, Brasil. Candidate-se agora!",
+      "empresa": "Glassdoor",
+      "fonte": "E-mail (Glassdoor)",
+      "url": "https://www.glassdoor.com.br/job-listing/api/rjtRedirect?loc=Trabalho remoto, Brasil&userValidationKey=oapiOgrr:5s1WMmNClg02jeHmAZ5CCA&keywords=engenheiro de desenvolvimento de software&JAK=51Rg0KXREoejxHii9_iVyA:l9uXH6erBLWhuHJijZZXtSWnmnqoDdtt6h_fxb6rvrSrVPizsi6k4Jt6EQfJiAJx:Cyoh7_N0TACnTwR4RzZpRZkV_oPbH8HBkbzuIShFEPc&source=RELATED_EMAIL_JOB_ALERT&key=oAObgPra:jAmS7KsTYLrLSuJVFbplDg&oneClick=true&utm_medium=email&utm_source=jobalert&utm_campaign=jobAlertAlert&utm_content=ja-related-jobs-1&utm_term=jasublinelenvar",
+      "nota": 0,
+      "aprovada": false,
+      "motivo": "A vaga trata-se de um alerta agregador de multiplas posicoes incompatíveis (senioridades plenas, senior e .NET, além de perfis que nao sao de desenvolvimento) e",
+      "ia_ok": true
+     },
+     {
+      "titulo": "Glassdoor",
+      "empresa": "Glassdoor",
+      "fonte": "E-mail (Glassdoor)",
+      "url": "https://www.glassdoor.com.br?utm_medium=email&utm_source=jobalert&utm_campaign=jobAlertAlert&utm_content=ja",
+      "nota": 0,
+      "aprovada": false,
+      "motivo": "A descricao da vaga e um e-mail agregador do Glassdoor com varias oportunidades distintas, nenhuma especificamente junior e compativel com o perfil.",
+      "ia_ok": true
+     },
+     {
+      "titulo": "Ver mais vagas",
+      "empresa": "Glassdoor",
+      "fonte": "E-mail (Glassdoor)",
+      "url": "https://www.glassdoor.com.br/Vaga/trabalho-remoto-brasil-assistente-de-desenvolvimento-vagas-SRCH_IL.0,22_IS12226_KO23,52.htm?ja=420945408&uvk=oapiOgrr:5s1WMmNClg02jeHmAZ5CCA&utm_medium=email&utm_source=jobalert&utm_campaign=jobAlertAlert&utm_content=ja-ja-alljobs-JACTABOTTOM&utm_term=jasublinelenvar",
+      "nota": 2,
+      "aprovada": false,
+      "motivo": "A descrição da vaga é um apanhado de links e alertas variados, contendo posições sêniores e fora do perfil júnior.",
+      "ia_ok": true
+     },
+     {
+      "titulo": "ENC: Sobre a sua candidatura no nosso processo.",
+      "empresa": "Gupy",
+      "fonte": "E-mail (Gupy)",
+      "url": "https://email.gupy.com.br/c/eJwki0tuhDAQBU9j74Lsxh9Y9CIbrhE1_gxWACNPA5rbRyi790pVEXMenAaZUPtxsNY6a-SCSjsbY-zB9G7MjjKZMVg1OBeNTr2XBUGB0wCjNsb3pqOk1Oxz8jHO3o5GGPU6j08X6tbNTa64MB-i_xYwCZie8_6f9313ZX8zvRptjy5gKjundtFaW80lFFoFTLLhQeda9qVeJXBtgxVGLZU3KuvTScacUpwp_P6kB0rGULeD9s_XoK1kPFqNZ-BSd3kh_AUAAP__RgtPyQ",
+      "nota": 0,
+      "aprovada": false,
+      "motivo": "A vaga trata-se de um e-mail de encerramento de processo seletivo (banco de talentos), portanto não está ativa para candidatura.",
+      "ia_ok": true
+     },
+     {
+      "titulo": "ENC: Sobre a sua candidatura no nosso processo.",
+      "empresa": "Gupy",
+      "fonte": "E-mail (Gupy)",
+      "url": "https://email.gupy.com.br/c/eJwUy02OhCAQQOHTwG4MlPzogsVsvMakgKIlo0JobOPtO25f3hddSpORwMlJO09aa6MVX92IZKzCYCcrhSVDI85A6I1JSaboeXYgwEiAWSplRzUgCeFtIhujt3pWTInXWe8hlH3wjW9u7b2-2fjLYGGwXNc15OPd8dVwfyYGy343HErKIePGYOHNVTy3fKzlk0MvbdJMibX0HfP2EN5dIooew_8fPZF3F8pe8bh_Jql5d7WVeIaey8E_Dr4BAAD__4oCS2A",
+      "nota": 0,
+      "aprovada": false,
+      "motivo": "A vaga trata-se de uma notificacao de encerramento de processo e direcionamento para banco de talentos.",
+      "ia_ok": true
+     },
+     {
+      "titulo": "ENC: Sobre a sua candidatura no nosso processo.",
+      "empresa": "Gupy",
+      "fonte": "E-mail (Gupy)",
+      "url": "https://email.gupy.com.br/c/eJwUy0GOhCAQQNHTwG4MlJTgohaz8RqdAqElo2IQ2_TtJ25f_p8pJTdokJG0HR0iDmjkQg6D7r3tk_WjGaxJCjD4oJzuB-Q0ykygYNAAozbG9qbjqJS3Kdp59hZHI4x6X8e3C2XrfJUrLa0dp-h_BUwCpvu-u7yfjd-Vtyd6LHKNr7DyuQiYZKWDrzXvS_nk0Ep1KIxaSts4r88hG6UYZ8_h7xUflI1C2Q7evz9Oo2x01DJfoeWyyw_BfwAAAP__lu5KMQ",
+      "nota": 0,
+      "aprovada": false,
+      "motivo": "A vaga trata-se de uma notificacao de encerramento de processo seletivo e inclusao em banco de talentos.",
+      "ia_ok": true
+     },
+     {
+      "titulo": "ENC: Sobre a sua candidatura no nosso processo.",
+      "empresa": "Gupy",
+      "fonte": "E-mail (Gupy)",
+      "url": "https://email.gupy.com.br/c/eJwUy8FuhCAQgOGngVuNzILgYQ69-BrNAONKqmLYce2-feP1z_9lnOcwGNCMxo_BOTc4qxf0YYhAASCyccEliiOxY4KY84MHqwtCD4MBGI21_mE74r6Pfmafc_RutMr2z_P4dKluXWx6xUXkeKnHt4JJwXRdV1f2l9Cz0XZPCqayCzf6ozqXVGhVMOmGB51r2Zf6LklqC07ZfqmyUVlvpQVn5hwp_f7wHbVgqttB--crGKcFj1bzmaTUXb8R_gMAAP__i4tMyw",
+      "nota": 0,
+      "aprovada": false,
+      "motivo": "A vaga trata-se de um e-mail de encerramento de processo seletivo (recusa), no qual a empresa indica direcionamento para banco de talentos.",
+      "ia_ok": true
+     },
+     {
+      "titulo": "ENC: Sobre a sua candidatura no nosso processo.",
+      "empresa": "Gupy",
+      "fonte": "E-mail (Gupy)",
+      "url": "https://email.gupy.com.br/c/eJwUy02OhCAQQOHTwG4MYCG4qMVsvMak-FMyKoTGNn37jtuX9wVMyU5S8YjSzFZrPWngGxI4GM2UUoKZjDVBWKknEpp8oNHMPKMSapJKzRLAjDBQFMKZFE0IzugZGIj1qp_Bl2Nwje-49V5fbPxlamFque97yOer09roeCamlrW5krLPtDO18IaVrj2fW3ln30uzmoHYSj8o7w_gHVOMwZH__4tP5B19OSqdnx8rNe9YWwmX77mc_I3qGwAA__-UO0on",
+      "nota": 0,
+      "aprovada": false,
+      "motivo": "A vaga trata-se de uma mensagem de encerramento de processo seletivo e redirecionamento para banco de talentos.",
+      "ia_ok": true
+     },
+     {
+      "titulo": "ENC: Sobre a sua candidatura no nosso processo.",
+      "empresa": "Gupy",
+      "fonte": "E-mail (Gupy)",
+      "url": "https://email.gupy.com.br/c/eJwUyzGOrDAMgOHTJN1DwdgQihSv4Ror4yRDtEAQYwbN7Ve0v_4vhpx934JNoR1GT0Q9oV2CF8-cRhmZeiRKHpyg9Blih5mwsyWAg74FGFvEocOGk3PzkNMQ4zzQiAbd6zq-jdStmU-7hkX1eJvuv4HJwHTfd1P2t_Lr5O2ZDEzbpbxrzUUKrwYme4aDr7XsS_0U0Xp6MuiWqhuX9TFWQ04pziy_P-mJVoPU7eD9-8-3ZDUcZ42XaKm7_QT4CwAA__-V7EuH",
+      "nota": 0,
+      "aprovada": false,
+      "motivo": "A vaga trata-se de um e-mail de encerramento de processo seletivo (banco de talentos).",
+      "ia_ok": true
+     },
+     {
+      "titulo": "ENC: Sobre a sua candidatura no nosso processo.",
+      "empresa": "Gupy",
+      "fonte": "E-mail (Gupy)",
+      "url": "https://email.gupy.com.br/c/eJwUizuOrDAQAE9jZw-Zpo0hcPASrrFq_AHPAo2Y9qC5_YqwSlXR5zz0LejkWzcO1treol59MmQhDxlHCjRCdDakDk3fB6QuodHFg4G-BRhbRNdhQ8mY2eXkYpydHVGhWer5bQLvzXzpza8i51t1_xVMCqb7vptyvIWWi_YnUjA9XKQKv3ihVz2EFUz68ifVrRwrf0oQvgar0KwsO5XtGbX4nFKcKfz-pEdq8YH3k47vv6G1Wvx5caxBCh_64-EvAAD__15qTfs",
+      "nota": 0,
+      "aprovada": false,
+      "motivo": "A vaga trata-se de um e-mail de encerramento de processo seletivo (banco de talentos), sendo incompatível.",
+      "ia_ok": true
+     },
+     {
+      "titulo": "ENC: Sobre a sua candidatura no nosso processo.",
+      "empresa": "Gupy",
+      "fonte": "E-mail (Gupy)",
+      "url": "https://email.gupy.com.br/c/eJwsyjtuxCAQANDTQJcVzA4fF1Ok8TUivjGKbRAZW9rbRyulfXqZavVWgyyk3eKNMdag3AidNZCVDdm7uGiwIaukqsZatI3Oy0agwGqARSO6Jz5CUSq6WlzO0ZkFBarva7weqR-POOVOG_P4Fc9PAauAtZ1c5h32Pv-HgFVOGuHa27n1uyXu0xuBaut8hLa_m2SqpeQY0s9XeaNkSv0Y4Xx9eG0k05g9X4lbP-VN8BcAAP__th9FLA",
+      "nota": 0,
+      "aprovada": false,
+      "motivo": "A vaga trata-se de uma notificacao de encerramento de processo seletivo e inclusao em banco de talentos.",
+      "ia_ok": true
+     },
+     {
+      "titulo": "ENC: Sobre a sua candidatura no nosso processo.",
+      "empresa": "Gupy",
+      "fonte": "E-mail (Gupy)",
+      "url": "https://email.gupy.com.br/c/eJwUykuOriAQQOHVwOwaQIrHoAZ34jY6vKolrUJo_BN333F6zpeRyBmpeEFpvQMAA5rvGClmnyL4YLOkkgwEI1efRBFEjohXVEIZqZSXWttVL6EIES0Vm3O04DXT4vvuz5LaucTBD9zn7L9s_c_UxtR2PiPE8V6mNj6wh_uo194-Nc02HDAt9jbPUI_X8IlUSo4h_XyVN_KJqZ09XM8_J4FP7KPlO83aLv5B9RcAAP__ue9DzQ",
+      "nota": 0,
+      "aprovada": false,
+      "motivo": "A vaga é um email de feedback informando que o candidato não foi selecionado e foi direcionado para o banco de talentos.",
+      "ia_ok": true
+     },
+     {
+      "titulo": "ENC: Sobre a sua candidatura no nosso processo.",
+      "empresa": "Gupy",
+      "fonte": "E-mail (Gupy)",
+      "url": "https://email.gupy.com.br/c/eJwUyjtuxCAQgOHTMF0sGPMwxRRpfI2IZ0CxDWLxSnv7yO3_f5Fy3rRASCSM3ZRSWkkoZFxKOkbvg4hZ2OB0NtpzixxXbjVCJeSoBaIVUppVLi5x7k1OJkZvlJVM8t-7f5bQzsUPOKjM2V9s_Wa4M9zD4V7Fj2cz3GFQd_dRr9LeNcw2NsUkL22erh6PgUk5pehd-PtJT4RJoZ3dXZ-vTSiY1EeLd5i1XfAm_A8AAP__d55DTw",
+      "nota": 0,
+      "aprovada": false,
+      "motivo": "A vaga é na verdade um e-mail de rejeição informando que o candidato não seguiu no processo e seus dados foram para banco de talentos.",
+      "ia_ok": true
+     },
+     {
+      "titulo": "ENC: Sobre a sua candidatura no nosso processo.",
+      "empresa": "Gupy",
+      "fonte": "E-mail (Gupy)",
+      "url": "https://email.gupy.com.br/c/eJwUys1uhSAQQOGngV2NwODgYhbd-BrN8FdJVQjFm963b9ye80XK2S1Ky0QKV2etXSzInZi9ycDgAFmh94AIKXLGNZuwGCcL6VkvSutVAaCBidM8e8wJY_RoVxAwf9_tPYV6Tr7Lg_Yx2q8wn0JvQm_lGqnzHz9f6E12anwf5drrq4RRu7MC5r2Ok8vxGDkopxQ9h5-v9EQ5KNSz8fX-cMrKQa3XeIdR6iVfpP8DAAD__8ROQ9k",
+      "nota": 0,
+      "aprovada": false,
+      "motivo": "A vaga é um email de feedback informando que o candidato não foi selecionado e foi direcionado para o banco de talentos.",
+      "ia_ok": true
+     },
+     {
+      "titulo": "ENC: Sobre a sua candidatura no nosso processo.",
+      "empresa": "Gupy",
+      "fonte": "E-mail (Gupy)",
+      "url": "https://email.gupy.com.br/c/eJwsyjtuxCAQANDTQBcLjxk-xRRpfI2I7xrFNojFa-3to5XSPr1IORs1A080a2sQUaHkGykTQ8RFWavVon1UKlgLKAwaqQN4XggEqBnAzlLqRU4uCeF1TjpGr9FKJsXjau8p1GPyne-0jdGebPlmsDJY7_ueHt0_839gsPJOzV17Obf6KmHUbpBJsdVxuLJ_Gh-UU4rehd-f9EE-KNSjufP9ZWbkg1qv8Qqj1JO_CP4CAAD__xIJRCI",
+      "nota": 0,
+      "aprovada": false,
+      "motivo": "A vaga trata-se de um e-mail de encerramento de processo seletivo e redirecionamento para banco de talentos.",
       "ia_ok": true
      }
     ]
